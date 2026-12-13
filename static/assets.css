@@ -88,3 +88,5 @@ nav a:hover,nav a.on{color:var(--ink);text-decoration:none}
 footer{border-top:1px solid var(--line);margin-top:80px;padding:40px 0;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer a{color:var(--muted)}
+.post a.more{margin-left:14px;font-size:.9rem;color:var(--muted,#a89f94);text-decoration:underline}
+.post .pick{margin-top:18px}

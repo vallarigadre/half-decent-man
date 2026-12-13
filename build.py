@@ -144,6 +144,7 @@ post_body = f"""
 write("posts/grinch-nfl-gift-guide/index.html", page(POST_TITLE, POST_DESC, post_body, POST_URL, "Style"))
 
 from posts import POSTS, amz
+from picks import pick, dp
 
 # ---------- generated posts ----------
 all_posts = []  # newest first: (url, title, desc, kicker, img, pillars)
@@ -154,17 +155,27 @@ for p in POSTS:
     mid = len(p["items"]) // 2
     for idx, (h, best, text, tip, label, q) in enumerate(p["items"]):
         t = f'<p class="tip">Half decent tip: {tip}</p>' if tip else ""
+        pk = pick(p['slug'], f'item-{idx+1}')
+        if pk:
+            href = L(p['slug'], f'item-{idx+1}', dp(pk[1]))
+            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn ghost" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a> <a class="more" href="{amz(q)}" target="_blank" rel="nofollow sponsored noopener">or see more {label}</a></p>'
+        else:
+            pk_html = f'<p><a class="btn ghost" href="{L(p["slug"], f"item-{idx+1}", amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>'
         blocks.append(f"""<h2>{h}</h2>
 <span class="best">Best for</span>
 <p><strong>{best}</strong></p>
 <p>{text}</p>
 {t}
-<p><a class="btn ghost" href="{L(p['slug'], f'item-{idx+1}', amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>""")
+{pk_html}""")
         if idx == mid - 1 and len(imgs) > 1:
             blocks.append(ph(imgs[1], p["images"][1][0]))
     extra = "".join(p["extra"])
     if p["extra_link"]:
-        extra += f'<p><a class="btn ghost" href="{L(p["slug"], "extra", amz(p["extra_link"][1]))}" target="_blank" rel="nofollow sponsored noopener">{p["extra_link"][0]}</a></p>'
+        ek = pick(p['slug'], 'extra')
+        if ek:
+            extra += f'<p class="pick"><span class="best">Our pick</span><br><strong>{ek[0]}</strong></p><p><a class="btn ghost" href="{L(p["slug"], "extra", dp(ek[1]))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
+        else:
+            extra += f'<p><a class="btn ghost" href="{L(p["slug"], "extra", amz(p["extra_link"][1]))}" target="_blank" rel="nofollow sponsored noopener">{p["extra_link"][0]}</a></p>'
     body = f"""
 <article>
 <div class="post-head narrow">

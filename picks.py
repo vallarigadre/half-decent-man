@@ -1,0 +1,50 @@
+"""Specific product picks per post. Each entry: id -> (product name, ASIN).
+Links become https://www.amazon.com/dp/ASIN?tag=... at build time.
+links.json (Link Swap page) still overrides any of these."""
+TAG = "creativedi03c-20"
+
+def dp(asin):
+    return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
+
+PICKS = {
+ "five-minute-grooming-routine": {
+  "item-1": ("CeraVe Foaming Facial Cleanser", "B01N1LL62W"),
+  "item-2": ("CeraVe AM Facial Moisturizing Lotion SPF 30", "B00F97FHAW"),
+  "item-3": ("Philips Norelco Multigroom 7000", "B0BQN7TMFS"),
+  "item-4": ("American Crew Fiber (matte hold)", "B0BQCTF5BW"),
+  "item-5": ("Nautica Voyage Eau de Toilette", "B000P22TIY"),
+  "extra":  ("HLC Leather Toiletry Bag", "B0CCZR6KBW"),
+ },
+ "game-night-setup": {
+  "item-1": ("Govee Warm White LED Strip Lights, 16.4 ft", "B07XGKX327"),
+  "item-2": ("COSCO 34\" Folding Card Table", "B00SOWJS9K"),
+  "item-3": ("True Galvanized Beverage Tub, 6.3 gal", "B09GW71HLR"),
+  "item-4": ("Royal Craft Wood Bamboo Serving Board", "B0723B35QQ"),
+  "item-5": ("300-Chip Poker Set in Aluminum Case", "B003GY7W3K"),
+  "item-6": ("JBL Flip 6 Bluetooth Speaker", "B09GJZKQ3K"),
+ },
+ "offline-hobbies-for-men": {
+  "item-1": ("Kodak Ektar H35 Half Frame Film Camera", "B0B1J582SJ"),
+  "item-2": ("Lodge 12\" Cast Iron Skillet", "B00006JSUB"),
+  "item-3": ("Black Diamond Mojo Chalk Bag", "B09XWQLH3M"),
+  "item-4": ("Victrola Eastwood Record Player with Speakers", "B09C1ZK5V6"),
+  "item-5": ("KAKURI Japanese Woodworking Starter Kit", "B0CN8MK9DF"),
+  "item-6": ("Chess Armory 15\" Wooden Chess Set", "B01256V578"),
+  "item-7": ("Thousand Heritage Bike Helmet", "B01MZ616DK"),
+ },
+ "winter-capsule-wardrobe-men": {
+  "item-1": ("Amazon Essentials Wool Blend Topcoat", "B0FF6B2XFF"),
+  "item-2": ("Dickies Tradebuilt Canvas Chore Coat", "B0C5BDY3V4"),
+  "item-3": ("Kallspin Chunky Cable Knit Crewneck", "B0FHWJ6P26"),
+  "item-4": ("Kallspin 100% Merino Quarter-Zip", "B0HF3WRS1P"),
+  "item-5": ("Amazon Essentials Stretch Oxford Shirt", "B09QX18QCC"),
+  "item-6": ("Carhartt K87 Heavyweight Pocket Tee", "B01BXGKIJM"),
+  "item-7": ("Levi's 505 Regular Fit Jeans, Rinse", "B0018OFIT0"),
+  "item-8": ("label.m Charcoal Wool Dress Trousers", "B07TDK9BHJ"),
+  "item-9": ("Clarks Desert Chelsea Boot, Dark Brown Suede", "B0DS6MTGCJ"),
+  "item-10": ("adidas Originals Stan Smith, Triple White", "B01DEDTZ28"),
+ },
+}
+
+def pick(slug, pid):
+    return (PICKS.get(slug) or {}).get(pid)
