@@ -7,6 +7,18 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ "last-minute-gifts-for-men-under-50": {
+  "item-1": ("YETI Rambler 20 oz Tumbler, Graphite", "B086SM9DRW"),
+  "item-2": ("Carhartt Knit Cuffed Beanie (A18)", "B0CPTDQPL1"),
+  "item-3": ("Gerber Suspension NXT 15-in-1 Multi-Tool", "B07DD69QN3"),
+  "item-4": ("Mixology Whiskey Glass and Stones Gift Set", "B08F5HHJ4G"),
+  "item-5": ("Anker Nano Power Bank, 10,000mAh 30W", "B0C9CPK4GL"),
+  "item-6": ("Lodge 12\" Cast Iron Skillet", "B00006JSUB"),
+  "item-7": ("Chess Armory 15\" Wooden Chess Set", "B01256V578"),
+  "item-8": ("Nautica Voyage Eau de Toilette", "B000P22TIY"),
+  "item-9": ("HLC Leather Toiletry Bag", "B0CCZR6KBW"),
+  "item-10": ("Carhartt K87 Heavyweight Pocket Tee", "B01BXGKIJM"),
+ },
  "five-minute-grooming-routine": {
   "item-1": ("CeraVe Foaming Facial Cleanser", "B01N1LL62W"),
   "item-2": ("CeraVe AM Facial Moisturizing Lotion SPF 30", "B00F97FHAW"),
