@@ -13,6 +13,8 @@ Men's lifestyle blog (style, grooming, hobbies, hosting) at https://halfdecentma
 
 Save blog photos into `static/images/` with the exact file names from the weekly photo prompts file (for example `game-night-setup-1.jpg`). Until a photo is there, the site shows a dark block in its place.
 
+Each pick in a list post also gets its own photo, saved as `<post-slug>-item-N.jpg` (N is the pick's number, for example `last-minute-gifts-for-men-under-50-item-3.jpg`). It sits under that pick's heading. If an item photo is missing, nothing shows in its place.
+
 ## Link swap
 
 The Half Decent Man Link Swap page saves your SiteStripe links and starts the swap task, which writes them into `links.json` and pushes. The site is live with your links a few minutes later.

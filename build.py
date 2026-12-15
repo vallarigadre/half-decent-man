@@ -164,7 +164,9 @@ for p in POSTS:
             pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn ghost" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a> <a class="more" href="{amz(q)}" target="_blank" rel="nofollow sponsored noopener">or see more {label}</a></p>'
         else:
             pk_html = f'<p><a class="btn ghost" href="{L(p["slug"], f"item-{idx+1}", amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>'
+        item_img = f'<figure class="item"><div class="ph"><img src="/images/{p["slug"]}-item-{idx+1}.jpg" alt="{label[0].upper() + label[1:]}" loading="lazy" onerror="this.closest(\'figure\').remove()"></div></figure>'
         blocks.append(f"""<h2>{h}</h2>
+{item_img}
 <span class="best">Best for</span>
 <p><strong>{best}</strong></p>
 <p>{text}</p>
