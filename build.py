@@ -19,6 +19,8 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg"):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M8HY6Z0QJQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M8HY6Z0QJQ');</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -47,6 +49,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg"):
 <div>&copy; {year} Half Decent Man. Dress better. Host better. Mostly.</div>
 <div><a href="/about/">About</a> &nbsp;·&nbsp; <a href="/about/#disclosure">Affiliate disclosure</a></div>
 </div></footer>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(/amazon\.com|amzn\.to|a\.co\//.test(h)&&window.gtag){gtag('event','affiliate_click',{link_url:h,link_text:(a.innerText||'').trim().slice(0,100),page_path:location.pathname});}});</script>
 </body>
 </html>
 """
