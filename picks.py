@@ -7,6 +7,17 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ "holiday-party-outfits-for-men": {
+  "item-1": ("WEEN CHARM Velvet Blazer, Slim Fit, Green", "B07WG5ST32"),
+  "item-2": ("Amazon Essentials Soft Touch Cotton Blend Turtleneck", "B08617NZ3Q"),
+  "item-3": ("Van Heusen Slim Fit Flex Collar Stretch Dress Shirt", "B074QV4BFK"),
+  "item-4": ("WANDM Knit Tie, Square End, Navy", "B07N7DQZRB"),
+  "item-5": ("SAOL Aran Cable Shawl-Collar Cardigan", "B07K8XMWW1"),
+  "item-6": ("Weatherproof Vintage Fair Isle Crew Neck Sweater", "B08QRLYMTM"),
+  "item-7": ("Dockers Slim Fit Signature Khaki Lux Cotton Stretch, Black", "B077PQVR4K"),
+  "item-8": ("G.H. Bass Larson Weejuns Penny Loafer", "B07T89XSJG"),
+  "item-9": ("Timex Weekender 38mm Watch, Leather Strap", "B071KWGY4P"),
+ },
  "last-minute-gifts-for-men-under-50": {
   "item-1": ("YETI Rambler 20 oz Tumbler, Graphite", "B086SM9DRW"),
   "item-2": ("Carhartt Knit Cuffed Beanie (A18)", "B0CPTDQPL1"),
