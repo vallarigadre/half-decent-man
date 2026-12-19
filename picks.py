@@ -1,7 +1,7 @@
 """Specific product picks per post. Each entry: id -> (product name, ASIN).
 Links become https://www.amazon.com/dp/ASIN?tag=... at build time.
 links.json (Link Swap page) still overrides any of these."""
-TAG = "creativedi03c-20"
+TAG = "halfdecentman-20"
 
 def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"

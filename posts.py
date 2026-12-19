@@ -1,5 +1,5 @@
 from urllib.parse import quote_plus
-TAG = "creativedi03c-20"
+TAG = "halfdecentman-20"
 
 def amz(q):
     return f"https://www.amazon.com/s?k={quote_plus(q)}&tag={TAG}"
@@ -11,7 +11,7 @@ POSTS = [
  "pillar": "Style",
  "kicker": "Style · Holiday Parties",
  "date": "December 2026",
- "read": "6 min read",
+ "read": "8 min read",
  "title": "Holiday Party Outfits for Men: What to Wear to Every Kind of Party",
  "desc": "Office party, cocktail party, family dinner or friends' place. Nine pieces and simple outfit formulas so you look right at every holiday party this year.",
  "intro": [
@@ -65,7 +65,7 @@ POSTS = [
  "pillar": "Style",
  "kicker": "Gift Guides · Under $50",
  "date": "December 2026",
- "read": "6 min read",
+ "read": "8 min read",
  "title": "Last-Minute Gifts for Men Under $50 (That Don't Look Last-Minute)",
  "desc": "Ten useful, good-looking gifts for men under $50 that still arrive before Christmas. For dads, boyfriends, brothers and the guy who says he wants nothing.",
  "intro": [
@@ -121,7 +121,7 @@ POSTS = [
  "pillar": "Grooming",
  "kicker": "Grooming · Routines",
  "date": "December 2026",
- "read": "5 min read",
+ "read": "8 min read",
  "title": "The 5-Minute Morning Grooming Routine for Guys Who Hate Routines",
  "desc": "Five steps, five minutes, zero fuss. The simple morning grooming routine that makes you look rested even when you aren't.",
  "intro": [
@@ -163,7 +163,7 @@ POSTS = [
  "pillar": "Hosting",
  "kicker": "Hosting · Game Night",
  "date": "December 2026",
- "read": "6 min read",
+ "read": "8 min read",
  "title": "How to Host a Game Night That Doesn't Look Like a Dorm Room",
  "desc": "Lighting, drinks, snacks and the right games. How to host a grown-up game night at your place without spending a fortune.",
  "intro": [
@@ -207,7 +207,7 @@ POSTS = [
  "pillar": "Hobbies",
  "kicker": "Hobbies · Get Offline",
  "date": "December 2026",
- "read": "7 min read",
+ "read": "8 min read",
  "title": "7 Offline Hobbies for Guys Who Want to Get Off Their Phone",
  "desc": "Seven offline hobbies worth picking up this year, what they're like, and the one piece of gear you need to start each.",
  "intro": [
@@ -254,7 +254,7 @@ POSTS = [
  "pillar": "Style",
  "kicker": "Style · Capsule Wardrobe",
  "date": "December 2026",
- "read": "6 min read",
+ "read": "8 min read",
  "title": "The 10-Piece Winter Capsule Wardrobe for Men",
  "desc": "Ten pieces, dozens of outfits. The simple winter capsule wardrobe that covers work, weekends and nights out.",
  "intro": [

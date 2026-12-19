@@ -1,0 +1,417 @@
+"""Long-form additions per post: extra intro, per-item depth, a named second pick
+per item (replaces the old search links), extra sections, FAQ and outro.
+alts: item number -> (label, product name, ASIN, one-line reason)"""
+
+EXP = {}
+
+# ------------------------------------------------------------------ holiday
+EXP["holiday-party-outfits-for-men"] = {
+ "intro": [
+  "One rule before we start: at a holiday party you want to look like you made an effort, not like you tried too hard. The difference is usually one piece. A velvet blazer, a dark shirt or a good knit does the lifting, and everything around it stays simple.",
+  "If you only buy one thing from this list, make it the piece that fits the party you go to most. Office party regular? Start with the dark shirt. Cocktail invites? The blazer. Family dinners? The cardigan. Each section below also has a cheaper or nicer second option so you can match your budget.",
+ ],
+ "more": {
+  1: "Fit matters more with velvet than with any other fabric, because the pile catches light and shows every wrinkle and pull. The shoulder seam should sit right where your shoulder ends, and you should be able to button it without the fabric pulling into an X around the button. If it fits off the rack, great. If not, a tailor can take in the waist for very little.",
+  2: "Wear it tucked into trousers if you have a slim build, untucked if it's a little longer and you're wearing it over chinos. Black is the safe choice. Navy and camel look warmer in photos, and grey works best with a charcoal blazer.",
+  3: "If the office party starts at 5 pm and you're coming from your desk, keep the blazer at work and switch it in at 4:55. The dark shirt carries the whole look on its own, and with the sleeves rolled once it looks fine at a bar later too.",
+  4: "A knit tie has a square end and a textured weave, which makes it feel less formal than silk. That's exactly why it works at a party. Tie it in a simple four-in-hand knot and leave it a touch loose. It should end right at your belt buckle.",
+  5: "This is the piece for the house party or the in-laws' dinner, where a blazer feels too much and a hoodie feels like you didn't try. Wear it open over a tee or an oxford shirt. A thick shawl collar also does a good job of framing your face, which helps if you're the one in all the family photos.",
+  6: "The point of Fair Isle is that it nods to the season without turning you into the joke. Keep the colors muted (cream, navy, forest green, rust) and it looks like something you'd wear in January too. Pair it with dark denim and brown boots.",
+  7: "Black chinos sit right between jeans and dress trousers. They look sharp with a blazer and relaxed with a sweater, and they hide the inevitable spilled drink better than khaki ever will. Go for a slim or tapered leg with no break, or only a slight one, at the shoe.",
+  8: "Loafers are the shoe that works with everything on this list. Brown for warmer outfits, black or burgundy for dressier ones. Wear them with thin dark socks, or no-show socks if the party is somewhere warm.",
+  9: "You don't need anything expensive. A small round face and a leather strap say grown man. A giant smartwatch screen lighting up every time your group chat pings does not.",
+ },
+ "alts": {
+  1: ("Budget pick", "COOFANDY Men's Velvet Blazer, Notched Lapel", "B0B389P4K6", "Same look for less, with a notched lapel that also works over a turtleneck."),
+  2: ("Upgrade", "State Fusio 100% Merino Wool Turtleneck", "B07K5MVDJY", "Real merino is thinner and warmer, and it doesn't hold smells."),
+  3: ("Budget pick", "Amazon Essentials Slim-Fit Wrinkle-Resistant Stretch Dress Shirt", "B07P5KXGL7", "Comes in burgundy and dark green, and it survives a day at the office without ironing."),
+  4: ("Pair it with", "Retreez 5-Piece Pocket Square Gift Box Set", "B015ZRWLE0", "A folded pocket square finishes the tie and blazer look for a few dollars."),
+  5: ("Budget pick", "Amazon Essentials Soft Touch Shawl Collar Cardigan", "B08TVKQYY1", "A thinner, cheaper cardigan that layers easily under a coat."),
+  6: ("Alternative", "Nautica Fair Isle Crewneck Sweater", "B0C7JLDH8T", "All-cotton, classic fit, and a pattern that's festive without shouting."),
+  7: ("Alternative", "Amazon Essentials Slim-Fit Casual Stretch Chino", "B0DGQ68G2S", "A cheaper slim chino in black or charcoal, with stretch for the dance floor."),
+  8: ("Upgrade", "Cole Haan Pinch Grand Penny Loafer", "B072BPLKF1", "A cushioned sole you can stand in all night, with a dressier shape."),
+  9: ("Budget pick", "Casio MTP-V002L Analog Leather Watch", "B09MHFGRKJ", "A clean 38 mm dress watch that costs less than a round of drinks."),
+ },
+ "sections": [
+  ("Decoding the dress code", """<p>Holiday invites use a handful of phrases. Here's what each one actually means.</p>
+<ul>
+<li><strong>Casual:</strong> dark jeans, a sweater or Fair Isle knit, boots or clean sneakers. No hoodie.</li>
+<li><strong>Smart casual or \"festive\":</strong> chinos, a dark shirt or turtleneck, a cardigan or blazer, loafers.</li>
+<li><strong>Cocktail:</strong> a blazer is expected. Velvet is perfect. Add a tie if it's a work event.</li>
+<li><strong>Black tie optional:</strong> a dark suit and a tie at minimum. A velvet dinner jacket with black trousers also works.</li>
+</ul>"""),
+  ("Five mistakes to avoid", """<ul>
+<li><strong>Two statement pieces at once.</strong> A velvet blazer and a patterned shirt fight each other. Pick one.</li>
+<li><strong>The work shirt, untouched.</strong> If you came straight from the office, at least swap the shirt or add a knit.</li>
+<li><strong>Running shoes.</strong> They undo everything above them. Loafers or boots, every time.</li>
+<li><strong>Too tight.</strong> You'll be sitting, eating and reaching for drinks. Leave room.</li>
+<li><strong>Forgetting the coat.</strong> A sharp outfit under a puffy gym jacket loses its point at the door. A plain wool coat finishes the look.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("Can I wear jeans to a holiday party?", "Yes, to casual and most smart-casual parties. Keep them dark, with no rips, and dress up the top half with a knit or blazer."),
+  ("Is a velvet blazer too much for an office party?", "Not if the rest of the outfit is plain. Velvet blazer, black turtleneck or dark shirt, black chinos, and you'll look dressed up without being the loudest guy there."),
+  ("What colors work best for holiday outfits?", "Deep, rich colors: burgundy, bottle green, navy, charcoal and camel. They photograph well in warm light and feel seasonal without a theme."),
+  ("Should I wear a tie?", "Only if it's a work event or the invite says cocktail or dressier. A knit tie is the friendliest option because it feels relaxed."),
+ ],
+ "outro": "Pick the party you go to most, buy the one piece that fits it, and wear it with what you already own. That's the whole trick.",
+}
+
+# ------------------------------------------------------------------ gifts
+EXP["last-minute-gifts-for-men-under-50"] = {
+ "intro": [
+  "Every pick here passes three tests. It's under $50 (or close to it), it's something a guy will use, not put in a drawer, and it ships fast from Amazon with Prime. Each one also has a second option, either cheaper, nicer or a better fit for a certain kind of guy, so you can match him rather than settling.",
+  "Not sure what he's into? Go practical. Practical gifts get used, and used gifts are the ones that get remembered.",
+ ],
+ "more": {
+  1: "The reason this works as a gift: it's something most guys won't buy for themselves, even though they'd use it every day. It keeps coffee hot through a morning commute and ice frozen through an afternoon on the porch. Pick a neutral color unless you know his favorite.",
+  2: "The cuffed style fits almost every head and looks right with a work jacket, a puffer or a wool coat. Get it in a dark color like black, navy or brown if you're unsure. Bright orange is for guys who hunt or work outdoors.",
+  3: "The test for a good multi-tool is simple: does it have pliers, a knife, both screwdrivers and a bottle opener, and does it lock? Those five cover nearly every small job, from tightening a loose cabinet hinge to opening a stubborn package.",
+  4: "This is the gift for the guy who has a favorite bourbon and a shelf to put it on. The stones chill without watering the drink down. Add a small bottle of his usual and it turns into a complete present.",
+  5: "Look for 10,000mAh: enough for two full phone charges in something small enough for a jacket pocket. It's the gift he'll quietly thank you for at the airport, at a festival or on the next long road trip.",
+  6: "A Lodge skillet comes pre-seasoned and lasts forever, which makes it the rare gift under $50 that his grandkids could use. It goes from stovetop to oven to campfire. If he grills, it's perfect for smash burgers.",
+  7: "A real wooden set looks good left out on a coffee table, which is half the point. It turns into something you play over a drink instead of a box in a closet.",
+  8: "A classic, easygoing scent is the safe choice when you don't know his taste. Fresh and clean rarely offends anyone. Skip anything with \"intense\" or \"night\" in the name unless you know he likes heavier scents.",
+  9: "Most guys still pack their toiletries in a plastic grocery bag. A leather dopp kit fixes that, gets better looking as it ages, and makes him feel a little more put together every time he travels.",
+  10: "The heavyweight cotton is the point. It holds its shape after dozens of washes, looks good under a flannel or on its own, and it's the tee he'll still be wearing in five years.",
+ },
+ "alts": {
+  1: ("Budget pick", "Stanley Trigger-Action Travel Mug, 16 oz", "B097ZNJZM2", "Leakproof with a one-hand lid, so it can go in a work bag."),
+  2: ("Upgrade", "Smartwool Thermal Merino Reversible Cuffed Beanie", "B0CQY4Y4Z2", "Merino wool is warmer, softer and doesn't itch."),
+  3: ("Alternative", "Leatherman Wingman Multi-Tool", "B005DI0XM4", "The classic name in multi-tools, with spring-action pliers."),
+  4: ("For the whiskey purist", "Glencairn Whisky Glass, Set of 2", "B005IP5C0K", "The official tasting glass, made for sipping neat."),
+  5: ("For iPhone users", "Anker MagGo Power Bank, 10,000mAh Qi2", "B0D7DKJ75M", "Snaps onto the back of his phone, so there's no cable to carry."),
+  6: ("Pair it with", "Lodge Silicone Hot Handle Holder", "B09HB29MBK", "Adds a few dollars and saves him a burned hand on day one."),
+  7: ("Alternative", "CATAN Board Game (6th Edition)", "B0DYK1ZH2D", "For the guy who'd rather play with three friends than one."),
+  8: ("If you can stretch the budget", "Montblanc Legend Eau de Toilette", "B0050EB0Q4", "A grown-up, fresh scent that's often on sale near $50."),
+  9: ("Alternative", "Herschel Chapter Small Travel Kit", "B0C39Z6PMG", "Water-resistant and lighter, for the guy who travels light."),
+  10: ("Alternative", "Comfort Colors 1717 Heavyweight Tee", "B0C9222VG9", "Garment-dyed and softer, in faded colors with a vintage feel."),
+ },
+ "sections": [
+  ("Match the gift to the guy", """<ul>
+<li><strong>The coffee guy:</strong> the tumbler or the travel mug.</li>
+<li><strong>The outdoors guy:</strong> the beanie and the multi-tool.</li>
+<li><strong>The home cook:</strong> the skillet plus the handle holder.</li>
+<li><strong>The whiskey guy:</strong> the glass and stones set, or the Glencairn pair.</li>
+<li><strong>The traveler:</strong> the power bank and the dopp kit.</li>
+<li><strong>The game night host:</strong> the chess set or Catan.</li>
+<li><strong>The guy who has everything:</strong> the heavyweight tee. Nobody has enough good tees.</li>
+</ul>"""),
+  ("How to make a $30 gift feel like $100", """<ul>
+<li><strong>Pair two small things.</strong> A skillet with a handle holder, or whiskey stones with a bottle he likes.</li>
+<li><strong>Wrap it properly.</strong> Brown kraft paper and twine look more expensive than shiny paper.</li>
+<li><strong>Write a real card.</strong> Two specific lines about why you picked it matter more than the price tag.</li>
+<li><strong>Include a gift receipt.</strong> It takes the pressure off sizes and scents.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("What's the best gift for a man under $50?", "Something he'll use every day and wouldn't buy himself. An insulated tumbler, a good beanie or a compact power bank are the safest bets."),
+  ("Will these arrive before Christmas?", "Most are sold by Amazon with Prime shipping. Check the delivery date on the product page before you order, and pick the option that shows a date before the 24th."),
+  ("What if I don't know his size?", "Stick to the non-sized gifts: the tumbler, multi-tool, skillet, chess set, power bank or dopp kit. For the tee, go one size up if unsure."),
+  ("Is fragrance a risky gift?", "A little. Choose a classic, fresh scent and include a gift receipt. If you're unsure of his taste, choose something from another section."),
+ ],
+ "outro": "Pick one from the list that matches his habits, check the delivery date, and wrap it tonight. You're done.",
+}
+
+# ------------------------------------------------------------------ grooming
+EXP["five-minute-grooming-routine"] = {
+ "intro": [
+  "Most men either do nothing or buy a 12-step kit, use it for a week and give up. The routine below sits in the middle. It's five steps, five products and five minutes, and it covers everything that actually changes how you look: clean skin, protected skin, a tidy face, controlled hair and a scent that isn't last night's dinner.",
+  "Each step has our main pick and a second option. Start with the main picks if you're starting from zero. The second options are for guys who already have the basics and want to upgrade one thing.",
+  "One more thing before you start: do this in the same order every morning. Order turns it into a habit, and the habit is what gets results.",
+ ],
+ "more": {
+  1: "Use lukewarm water, not hot. Hot water strips your skin and leaves it tight and flaky by lunch. Massage the cleanser in for about 20 seconds, rinse, and pat dry with a clean towel instead of rubbing. If you shave, wash first. Clean skin gives a closer shave and less irritation.",
+  2: "SPF is the single most useful thing you can add to a routine. Most visible aging in men's faces comes from the sun, and it happens on cloudy days and through car windows too. A combined moisturizer with SPF means one step instead of two. Put on about a nickel-sized amount and don't forget your neck and ears.",
+  3: "Pick one length and stick to it. Stubble at 3 mm, a short beard at 5 to 8 mm, or a clean shave. The neckline is what makes it look intentional: imagine a line about two fingers above your Adam's apple and clean everything below it. Tidy the cheek line, and you're done. Do a full trim twice a week and touch up the neckline every other day.",
+  4: "Take a pea-sized amount, rub it between your palms until it's warm and almost invisible, and work it in from the back of your head to the front. That stops the clump of product sitting on your fringe. Damp hair gives a softer, looser hold. Dry hair gives more texture and grip.",
+  5: "Spray once on your neck or chest, from about six inches away. Don't rub your wrists together, because it breaks down the top notes faster. If someone can smell you from across the room, it's too much. The right amount is noticed only when someone leans in.",
+ },
+ "alts": {
+  1: ("Upgrade", "Jack Black Pure Clean Daily Facial Cleanser", "B000GDJDPE", "A gel that also works as a pre-shave wash, with a fresher feel."),
+  2: ("Upgrade", "La Roche-Posay Toleriane Double Repair Moisturizer UV SPF 30", "B01NCWV3KM", "Lighter texture with no white cast, good for sensitive skin."),
+  3: ("Budget pick", "Philips Norelco Multigroom 3000", "B01K1HPA60", "Covers beard, stubble and neckline for about half the price."),
+  4: ("Upgrade", "Hanz de Fuko Claymation", "7178679743", "Stronger hold with a matte finish, for thicker hair."),
+  5: ("Upgrade", "Versace Pour Homme Eau de Toilette", "B001HTTBWQ", "Fresh and citrusy, a small step up that still suits the office."),
+ },
+ "sections": [
+  ("The weekly add-ons (optional)", """<p>Once the daily routine is automatic, two weekly extras make a visible difference.</p>
+<ul>
+<li><strong>Exfoliate once or twice a week.</strong> A gentle scrub or exfoliating cleanser clears dead skin and helps prevent ingrown hairs if you shave.</li>
+<li><strong>Trim your nails and eyebrows on Sunday.</strong> Two minutes with clippers and small scissors. Nobody compliments neat eyebrows, but everybody notices a monobrow.</li>
+</ul>"""),
+  ("Common mistakes", """<ul>
+<li><strong>Using body wash on your face.</strong> It's too harsh. Your face needs its own cleanser.</li>
+<li><strong>Skipping SPF in winter.</strong> UV doesn't take the season off.</li>
+<li><strong>Too much product.</strong> Start with less paste and less fragrance than you think. You can always add more.</li>
+<li><strong>Letting the neckline grow out.</strong> It's the fastest way for a beard to look neglected.</li>
+<li><strong>Changing everything at once.</strong> Add one product at a time so you know what works for your skin.</li>
+</ul>"""),
+  ("What it costs", """<p>Using the main picks, the full kit runs roughly $100 to $150 up front, with the trimmer being most of it. The cleanser, moisturizer and paste each last two to three months. That's about the cost of one restaurant dinner every few months for a face that looks rested, every day.</p>"""),
+ ],
+ "faq": [
+  ("Do men really need a moisturizer?", "Yes, especially one with SPF. It stops dry, flaky skin and protects against sun damage, which is the main cause of early wrinkles."),
+  ("How often should I trim my beard?", "A full trim twice a week, and a quick neckline touch-up every other day, keeps any length looking intentional."),
+  ("What's the difference between paste, pomade and clay?", "Paste gives medium hold with a natural matte finish. Pomade is shinier and slicker. Clay is the strongest matte hold. For most guys, paste is the easiest to use daily."),
+  ("Morning or night?", "Morning, because of the SPF. If you want to add a night step later, wash your face again before bed and use a plain moisturizer."),
+ ],
+ "outro": "Five minutes, five steps, every morning. Give it two weeks and people will ask whether you've been on holiday.",
+}
+
+# ------------------------------------------------------------------ game night
+EXP["game-night-setup"] = {
+ "intro": [
+  "A good game night isn't about having the biggest TV or the fanciest table. It's about four things: people can see, people can sit, people can grab a drink without asking you, and nobody is bored. Get those right and it doesn't matter if the games are from 1985.",
+  "Below are the six pieces of a setup that works, in the order that matters most. Each one has a main pick and a second option, either bigger, cheaper or a different take, so you can build it to fit your space and your crowd.",
+ ],
+ "more": {
+  1: "Overhead lights make any room feel like a waiting room. Turn them off, run a warm LED strip behind the TV or under a shelf, and add one or two lamps at table height. Aim for warm white (around 2700K), not the cold blue that comes as default on cheap strips. People relax faster in warm, low light, and so do the conversations.",
+  2: "Count your regulars and add two. A 34-inch card table seats four comfortably. For six or more, you'll want a 4-foot table or two card tables pushed together. Check that every seat can reach the middle, because that's where the cards, chips and snacks end up.",
+  3: "Put the drinks somewhere you don't have to walk past every two minutes, with the opener tied to the tub and a stack of cups next to it. Fill it with ice an hour before guests arrive. One sign on the tub (\"help yourself\") saves you from being the bartender all night.",
+  4: "The rule is one hand. Anything that needs a fork or leaves fingers greasy will end up on the cards. Think pretzels, cured meats, cheese cubes, crackers, grapes, sliders and pigs in a blanket. Put out small plates and napkins at both ends of the board.",
+  5: "Have three kinds of game on hand: a quick warm-up (10 to 15 minutes), a main game (45 to 90 minutes) and a party game for when the group gets big or loud. Poker covers the main slot for most groups, and a party game like Codenames covers the rest. Explain rules in under two minutes or people tune out.",
+  6: "The right volume is quiet enough that nobody raises their voice. Pick a playlist with few lyrics: soul, funk, jazz or lo-fi. Put the speaker at one end of the room, pointed away from the table, so it fills the space without competing with conversation.",
+ },
+ "alts": {
+  1: ("Upgrade", "Govee Envisual TV Backlight T2", "B0BCQ9YQYW", "A camera matches the lights to what's on screen, which makes game day feel like a sports bar."),
+  2: ("For bigger groups", "Lifetime 4-Foot Fold-in-Half Table", "B0BSFHR7HV", "Seats six, folds flat into a closet and doubles as a buffet table."),
+  3: ("Upgrade", "Coleman 54-Quart Steel-Belted Cooler", "B08LMBMWKW", "Holds ice for days and looks good sitting in the corner of a room."),
+  4: ("Pair it with", "SMIRLY Charcuterie Board Set with Knives", "B084ZXFS8B", "Comes with cheese knives and small bowls for dips and olives."),
+  5: ("Alternative", "Codenames Party Game", "B014Q1XX9S", "Plays 4 to 8 people, takes two minutes to learn and works when not everyone plays poker."),
+  6: ("Budget pick", "Anker Soundcore 2 Bluetooth Speaker", "B09944VF6S", "Plenty loud for a living room, with 24-hour battery life."),
+ },
+ "sections": [
+  ("A simple game night timeline", """<ul>
+<li><strong>2 hours before:</strong> set the table, test the lights, chill the drinks.</li>
+<li><strong>1 hour before:</strong> fill the ice tub, start the playlist, set out the boards but keep the food covered.</li>
+<li><strong>30 minutes before:</strong> uncover the food, open one game box so people see what's coming.</li>
+<li><strong>Guests arrive:</strong> drinks first, warm-up game second. Start the main game once everybody has eaten something.</li>
+<li><strong>Last hour:</strong> switch to a party game and turn the music up a little. It signals the wind-down without anybody saying it.</li>
+</ul>"""),
+  ("Mistakes that kill a game night", """<ul>
+<li><strong>A game that's too long.</strong> Three-hour strategy games are for dedicated groups. Keep the main event under 90 minutes.</li>
+<li><strong>The host stuck in the kitchen.</strong> Prep everything before guests arrive. Your job is to play.</li>
+<li><strong>Bright overhead lights.</strong> They make everyone look tired and the room feel like an office.</li>
+<li><strong>Not enough seats.</strong> Borrow folding chairs before you need them. Nobody enjoys playing from the arm of a sofa.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("How many people do I need for a good game night?", "Four to six is the sweet spot. It's enough for most games and small enough that everybody stays in the same conversation."),
+  ("What games work for people who don't play games?", "Quick party games like Codenames or simple card games. Avoid anything with a thick rulebook for a mixed crowd."),
+  ("How much food should I put out?", "Plan about six to eight bites per person per hour, plus one thing more filling like sliders or a pizza order around the halfway point."),
+  ("Do I need a dedicated game table?", "No. A folding card table set up in the living room works fine and folds away afterward."),
+ ],
+ "outro": "Warm light, a proper table, self-serve drinks, one-hand food, the right games and a low playlist. Set it up once and the next game night takes ten minutes.",
+}
+
+# ------------------------------------------------------------------ hobbies
+EXP["offline-hobbies-for-men"] = {
+ "intro": [
+  "The best offline hobbies share three things. They use your hands, they have a skill curve you can actually see yourself climbing, and they give you something to show for the time, whether that's a roll of photos, a better dinner or a cutting board you made.",
+  "For each hobby below, you'll find what it's like to get into, what it costs to start, the one piece of gear that matters most, and a second pick that either completes the starter kit or gives you a different way in.",
+ ],
+ "more": {
+  1: "Film slows you down in a good way. You get 36 shots on a roll (72 on a half-frame camera), so you start thinking before you press the shutter. Getting a roll developed and scanned at a lab costs around $15 to $20, and the wait for the results is half the fun. Start with an ISO 400 film, which handles both daylight and indoor shots.",
+  2: "Learning to cook a handful of dishes properly beats owning a hundred recipes. Pick five: a steak, a roast chicken, a pasta, a stir-fry and an egg breakfast. Cook each one three times in a month and you'll be better than most people you know. A cast iron skillet does all five.",
+  3: "Bouldering is climbing short walls without ropes, over thick crash mats, so you can drop in at any gym without a partner. Day passes usually cost $20 to $30, with shoe rental included. It's a full-body workout disguised as a puzzle, and the regulars are usually happy to show beginners a route.",
+  4: "Records make listening an event again. You pick an album, put it on, and actually listen to a whole side. Start your collection at local record shops and thrift stores, where good used records often cost under $10. A belt-drive turntable with a decent stylus will treat your records better than an all-in-one suitcase player.",
+  5: "Start small: a cutting board, a bookend, a simple box. You don't need a garage full of power tools. A saw, a few chisels, sandpaper and some clamps will take you a long way. Free beginner projects on YouTube walk you through every cut.",
+  6: "Chess is free to learn online, and the apps will match you with someone your level in seconds. A real board on the coffee table, though, turns it into something you do with friends over a drink. Learn one opening for white and one defense for black, and you'll win more than you lose for a while.",
+  7: "Cycling is a hobby, transport and exercise at once. Start with weekend rides on bike paths or quiet roads, 10 to 15 miles, and build up. A helmet is the one non-negotiable piece of gear. Get one that fits snugly and sits level, two fingers above your eyebrows.",
+ },
+ "alts": {
+  1: ("Pair it with", "Kodak Ultramax 400 Film, 3-Pack", "B004R4N2B4", "Cheap, forgiving color film that works in most light."),
+  2: ("Pair it with", "Lodge Chainmail Scrubber", "B07FRVWBYT", "Cleans cast iron in seconds without stripping the seasoning."),
+  3: ("Pair it with", "La Sportiva Tarantulace Climbing Shoes", "B07BCK9CWR", "A comfortable first pair, so you can stop renting."),
+  4: ("Upgrade", "Audio-Technica AT-LP60X Turntable", "B07N3XJ66N", "Fully automatic belt-drive table, gentler on records. Add powered speakers."),
+  5: ("Alternative", "Irwin Marples 4-Piece Chisel Set", "B0000457K2", "Four classic bench chisels for traditional joinery."),
+  6: ("For travel", "Chess Armory Magnetic Travel Chess Set", "B07XPNG8P6", "Folds small and the pieces stay put, for flights and camping."),
+  7: ("Alternative", "Giro Register MIPS Bike Helmet", "B08FKPJYJG", "Added MIPS impact protection at a reasonable price."),
+ },
+ "sections": [
+  ("What each hobby costs to start", """<ul>
+<li><strong>Film photography:</strong> about $70 to $90 for a camera and film, plus $15 to $20 per roll to develop.</li>
+<li><strong>Cooking:</strong> about $30 to $45 for a skillet. You already buy food.</li>
+<li><strong>Bouldering:</strong> $20 to $30 per gym visit, or a monthly membership.</li>
+<li><strong>Vinyl:</strong> $100 to $200 for a turntable, plus records at whatever pace you like.</li>
+<li><strong>Woodworking:</strong> $60 to $120 for basic hand tools.</li>
+<li><strong>Chess:</strong> $0 online, $25 to $50 for a good board.</li>
+<li><strong>Cycling:</strong> a helmet is $50 to $100, plus a bike if you don't own one.</li>
+</ul>"""),
+  ("Pick the hobby that fits your week", """<ul>
+<li><strong>You have 20 minutes a night:</strong> chess or cooking.</li>
+<li><strong>You have weekend mornings:</strong> cycling or film photography.</li>
+<li><strong>You want to get fit without a gym routine:</strong> bouldering or cycling.</li>
+<li><strong>You want something social:</strong> bouldering, chess or cooking for friends.</li>
+<li><strong>You want something to show for it:</strong> woodworking or film.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("What's the cheapest hobby to start?", "Chess, since it's free to play online. Cooking is close behind, since you're buying food anyway."),
+  ("How do I stop quitting hobbies after a few weeks?", "Schedule it like a meeting, start small, and do it with someone else. A hobby with a set time and a friend is much harder to drop."),
+  ("Which hobby is best for meeting people?", "Bouldering. Gyms are social by design, and people talk about routes between climbs."),
+  ("Do I need expensive gear?", "No. Every hobby here can be started for under $100. Upgrade only once you know you'll stick with it."),
+ ],
+ "outro": "Pick one, buy the one piece of gear that matters, and put the first session in your calendar this week. The scrolling can wait.",
+}
+
+# ------------------------------------------------------------------ winter
+EXP["winter-capsule-wardrobe-men"] = {
+ "intro": [
+  "A capsule wardrobe is a small set of clothes that all work together. Ten pieces, picked well, give you more outfits than a closet full of random buys, because everything matches everything. It also means no more standing in front of the closet at 7:45 am wondering what goes with what.",
+  "The trick is color. Stick to neutrals (navy, charcoal, grey, camel, olive, brown, cream and white) and every top will work with every bottom. Each piece below also has a second option: cheaper, nicer or a slightly different style, so you can build the capsule at your own budget.",
+ ],
+ "more": {
+  1: "An overcoat should fall to mid-thigh or just above the knee and fit over a sweater without pulling at the shoulders. Camel and charcoal are the two most versatile colors: camel looks warmer with denim, charcoal looks sharper with trousers. Look for at least some wool in the blend for warmth.",
+  2: "The chore coat is your weekend and casual jacket. It sits between a sweater and a coat, works on its own on mild days, and layers under the overcoat when it gets really cold. Pick brown, olive or navy canvas. It will soften and look better the more you wear it.",
+  3: "A chunky cable knit adds texture, and texture is what keeps a neutral wardrobe from looking flat. Cream or oatmeal looks great with dark denim. Wear it over a tee on its own, or under the overcoat with the collar of an oxford showing.",
+  4: "The quarter-zip is the smart-casual workhorse. Zipped up, it looks clean under a coat. Half-open over an oxford, it looks right for an office. Merino is the best fabric for it: thin, warm and almost never smells, even after a long day.",
+  5: "An oxford button-down is the most versatile shirt in menswear. It dresses up with trousers and loafers, and down with jeans and sneakers. Go for white or light blue, and get it in a slim or regular fit so it tucks neatly but sits right untucked too.",
+  6: "Tees are your base layer. Two in white and grey, or white and navy, cover most of winter. Heavyweight cotton matters here, because thin tees look tired under a sweater after a few washes.",
+  7: "One pair of dark, raw-looking indigo jeans with no rips or fading works with every top on this list. Get them hemmed to sit on the top of your shoes with little or no bunching. Wash them inside out in cold water, and not too often.",
+  8: "Trousers are what make the capsule work for the office and dinners. Charcoal wool or flannel is warm and goes with every top here. A flat front and a slim, tapered leg keeps them modern.",
+  9: "Boots carry the capsule through rain, slush and long walks. Brown suede or leather Chelsea boots go with jeans and trousers alike. Treat suede with a protector spray before the first wear and it will survive most of winter.",
+  10: "White sneakers are the casual counterweight to the boots. Keep them clean with a damp cloth and a little soap once a week. A clean white sneaker looks sharp. A dirty one looks careless.",
+ },
+ "alts": {
+  1: ("Upgrade", "Calvin Klein Prosper Wool Blend Overcoat", "B07YT65Z5B", "A sharper tailored cut with a higher wool content, in camel or charcoal."),
+  2: ("Alternative", "Levi's Corduroy Sherpa Trucker Jacket", "B07FK7G4FK", "Warm sherpa lining and corduroy texture for colder weekends."),
+  3: ("Alternative", "Amazon Essentials Fisherman Cable Crewneck", "B08617NXYP", "A classic cable knit at a lower price."),
+  4: ("Budget pick", "Amazon Essentials Cotton Quarter-Zip Sweater", "B08TVL16MN", "All-cotton version that's easy to wash."),
+  5: ("Alternative", "Goodthreads Slim-Fit Stretch Oxford Shirt", "B09QWTWH96", "A slimmer cut with a little stretch for comfort."),
+  6: ("Budget pick", "Hanes Beefy-T Pocket Tee", "B00WK0U1EI", "Heavyweight cotton at a lower price, good for buying two."),
+  7: ("Slimmer fit", "Levi's 511 Slim Fit Jeans", "B08K6758PZ", "Slim through the leg for guys who find the 505 too roomy."),
+  8: ("Easy-care pick", "Haggar Premium Comfort Dress Pant, Charcoal", "B086TS4N42", "Machine washable, with a hidden stretch waistband."),
+  9: ("Alternative", "Thursday Boot Co. Duke Chelsea Boot", "B07NVVKVJP", "A sleeker leather Chelsea with a sturdy sole."),
+  10: ("Alternative", "Cole Haan Grand Crosscourt II Sneaker", "B073K417VQ", "A cushioned white leather sneaker that's a little dressier."),
+ },
+ "sections": [
+  ("The color plan", """<p>Keep it simple. Pick one main dark color (navy or charcoal), one warm neutral (camel, brown or olive) and one light color (cream, grey or white). Every piece on this list should fit into one of those three. That's how ten pieces become dozens of outfits.</p>"""),
+  ("How to care for a capsule so it lasts", """<ul>
+<li><strong>Wash less.</strong> Wool and denim don't need washing after every wear. Air them out overnight instead.</li>
+<li><strong>Fold knits, hang coats.</strong> Hanging sweaters stretches the shoulders.</li>
+<li><strong>Use a lint roller and a sweater comb.</strong> They keep knits looking new.</li>
+<li><strong>Rotate shoes.</strong> Give boots a day off between wears so they can dry out.</li>
+<li><strong>Use cedar blocks.</strong> They keep moths away from wool through the off season.</li>
+</ul>"""),
+  ("Building it on a budget", """<p>You don't have to buy all ten at once. Start with the three that do the most: the overcoat, the jeans and the boots. Then add one knit and one shirt. Fill in the rest over the season, and use the budget picks where the difference in quality matters least, like tees and quarter-zips.</p>"""),
+ ],
+ "faq": [
+  ("How many pieces should a men's winter capsule wardrobe have?", "Around ten core pieces, not counting socks, underwear and accessories. That's enough for variety and small enough that everything matches."),
+  ("What colors are best for a capsule wardrobe?", "Neutrals: navy, charcoal, grey, camel, olive, brown, cream and white. They all work together."),
+  ("Can a capsule wardrobe work for the office?", "Yes. The oxford shirt, quarter-zip, wool trousers, overcoat and boots cover most business-casual offices."),
+  ("How long does a capsule wardrobe take to build?", "One season, if you buy a few pieces a month. Start with the coat, jeans and boots."),
+ ],
+ "outro": "Ten neutral pieces, one simple color plan, and getting dressed in winter becomes the easiest decision of the day.",
+}
+
+# ------------------------------------------------------------------ grinch (hand-built page)
+EXP["grinch-nfl-gift-guide"] = {
+ "sections": [
+  ("How to pick the right piece for him", """<p>Start with how he watches the game, then match the piece.</p>
+<ul>
+<li><strong>Goes to the stadium:</strong> the hoodie or crewneck. They layer under a jacket for cold kickoffs.</li>
+<li><strong>Hosts at home:</strong> the Santa hat and the Grinch plush. He'll set the tone for the whole room.</li>
+<li><strong>Watches at a sports bar:</strong> the ugly sweater. It's a conversation starter with other fans.</li>
+<li><strong>Doesn't really dress up:</strong> the socks or the keychain. Small, useful, and he can rep the team quietly.</li>
+<li><strong>Collects things:</strong> the blind box charms. Get two and let him chase the rare one.</li>
+</ul>"""),
+  ("Sizing and fit tips", """<ul>
+<li><strong>Sweaters and hoodies:</strong> fan apparel tends to run true to size but a little boxy. Order his usual size for a relaxed fit, one up if he layers a shirt underneath.</li>
+<li><strong>Tees:</strong> his normal size. They're cut for a classic fit.</li>
+<li><strong>Not sure of his size?</strong> Go with the hat, socks, keychain or plush. No sizing required.</li>
+<li><strong>Check the size chart.</strong> Each product page has one. Compare it with a hoodie he already owns and likes.</li>
+</ul>"""),
+  ("Gift bundles by budget", """<ul>
+<li><strong>Stocking stuffer:</strong> socks plus a keychain.</li>
+<li><strong>Mid-range:</strong> a graphic tee plus a Santa hat.</li>
+<li><strong>The big one:</strong> the ugly sweater or hoodie plus the Grinch plush for the TV stand.</li>
+<li><strong>For the whole family:</strong> matching tees for everyone and a plush for the kids.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("Is the Grinch x NFL collection available for every team?", "Yes, FOCO makes the collection across all 32 NFL teams, though individual items can sell out for popular teams closer to Christmas."),
+  ("Will it arrive before Christmas?", "Check the delivery date on each product page before ordering. Order by mid-December to be safe."),
+  ("Is it a good gift for someone who doesn't like Christmas?", "That's the whole idea. The Grinch is the patron saint of guys who'd rather watch football than decorate."),
+  ("Can he wear it after the holidays?", "The hoodie, crewneck and tees work all through playoff season. The Santa hat is a December-only deal."),
+ ],
+}
+
+# ------------------------------------------------------------------ top-ups to reach 1,700+ words
+EXP["five-minute-grooming-routine"]["sections"].insert(1, ("Adjust it for your skin type", """<p>The routine works for most men as written, but a few small swaps make it fit your skin better.</p>
+<ul>
+<li><strong>Oily skin:</strong> you shine by midday and get the odd breakout. Stick with a foaming cleanser, use a light gel moisturizer, and keep a pack of blotting papers in your bag for the afternoon. Don't skip moisturizer: dry skin makes more oil to compensate.</li>
+<li><strong>Dry skin:</strong> your face feels tight after a shower and flakes around the nose and beard. Switch to a cream or hydrating cleanser, use a richer moisturizer, and take shorter, cooler showers in winter.</li>
+<li><strong>Sensitive skin:</strong> you get redness or razor burn easily. Choose fragrance-free products, shave with the grain, and always try a new product on a small patch of your jaw for two days before using it all over.</li>
+<li><strong>Combination skin:</strong> oily forehead and nose, dry cheeks. Use a gentle cleanser and a light moisturizer all over, plus a little extra on the dry spots.</li>
+</ul>
+<p>Not sure which one you are? Wash your face, wait an hour without putting anything on it, and look in the mirror. Shiny all over is oily, tight and dull is dry, shiny only in the middle is combination.</p>"""))
+EXP["five-minute-grooming-routine"]["faq"].append(("Can I use the same products if I shave every day?", "Yes. Wash first, shave, then moisturize. If you get razor burn, switch to a fragrance-free moisturizer and replace your blade more often, usually every five to seven shaves."))
+
+EXP["game-night-setup"]["sections"].insert(1, ("Easy snack menu for six people", """<p>You don't need to cook. Here's a menu that takes 20 minutes of prep and covers every kind of guest.</p>
+<ul>
+<li><strong>The board:</strong> two cheeses (one soft, one hard), salami, crackers, grapes and a small bowl of olives.</li>
+<li><strong>Something crunchy:</strong> pretzels, kettle chips or spiced nuts in two bowls at opposite ends of the table.</li>
+<li><strong>Something warm:</strong> frozen sliders or pigs in a blanket, straight from the oven at the halfway mark.</li>
+<li><strong>Something sweet:</strong> a box of cookies or brownies on a plate. Nobody needs more than that.</li>
+<li><strong>Drinks:</strong> a case of beer, two bottles of wine, sparkling water and one soft drink for the non-drinkers.</li>
+</ul>
+<p>Put the food on a side table, not the game table. It keeps cards clean and gives people a reason to stand up and stretch between rounds.</p>"""))
+
+EXP["offline-hobbies-for-men"]["sections"].append(("Your first month, hobby by hobby", """<ul>
+<li><strong>Film photography:</strong> shoot one roll in the first week, get it developed, and look at what worked. Shoot the second roll on purpose.</li>
+<li><strong>Cooking:</strong> pick two dishes and cook each one twice. Write down what you'd change.</li>
+<li><strong>Bouldering:</strong> go twice a week for four weeks. By week four, routes that felt impossible on day one will feel easy.</li>
+<li><strong>Vinyl:</strong> buy three records you already love, then one album you've never heard.</li>
+<li><strong>Woodworking:</strong> make one cutting board. Sand it well, oil it, and give it away.</li>
+<li><strong>Chess:</strong> play ten games a week online and review every loss for two minutes.</li>
+<li><strong>Cycling:</strong> ride every Saturday morning and add two miles each week.</li>
+</ul>
+<p>The goal for the first month isn't to be good. It's to show up enough times that the hobby becomes part of your week.</p>"""))
+
+EXP["winter-capsule-wardrobe-men"]["sections"].append(("The accessories that finish it", """<p>Three small things make the capsule look complete: a wool scarf in grey or navy, a pair of leather gloves, and a brown leather belt that matches the boots. None of them count toward the ten, and all of them last for years.</p>"""))
+
+EXP["grinch-nfl-gift-guide"]["sections"].insert(0, ("Why this collection works as a gift", """<p>Most holiday gifts for sports fans fall into two camps: generic team gear he already owns, or novelty Christmas stuff he'll never wear. The Grinch x NFL collection sits right between them. It's real licensed team gear, in his team's colors, with a holiday character that matches how a lot of guys feel about December: grumpy about the shopping, happy about the football.</p>
+<p>It also covers every budget. Socks and keychains work for a Secret Santa limit, tees and hats sit in the middle, and the ugly sweater and hoodie are the main-present pieces. Since it covers all 32 teams, you can shop for the whole family's mix of fans in one place, which saves you from opening six different team stores.</p>
+<p>Lastly, it's funny without being a joke at his expense. He gets to wear something festive and still look like a fan, not a guy who lost a bet.</p>"""))
+EXP["grinch-nfl-gift-guide"]["sections"].insert(2, ("How to wear it on game day", """<p>If he's heading to the stadium, layering is everything. December kickoffs get cold fast, especially for night games.</p>
+<ul>
+<li><strong>Base:</strong> the graphic tee or a thermal long sleeve.</li>
+<li><strong>Middle:</strong> the Grinch hoodie or crewneck.</li>
+<li><strong>Outer:</strong> a plain dark jacket, so the graphic still shows when it's unzipped.</li>
+<li><strong>Extras:</strong> the Santa hat over a beanie for warmth, and the holiday socks under boots.</li>
+</ul>
+<p>For a watch party at home, the ugly sweater over a white tee is all he needs. Add jeans and clean sneakers and he's the best-dressed fan in the room, which at a holiday watch party is a low bar.</p>"""))
+EXP["grinch-nfl-gift-guide"]["faq"].append(("How do I find his team's version?", "Open the collection, then filter by team on the store page. Every piece in this guide comes in all 32 team versions."))
+EXP["grinch-nfl-gift-guide"]["faq"].append(("What's the best piece if I can only buy one?", "The hoodie. He'll wear it the most, from December games through the playoffs and on cold weekends after that."))
+
+EXP["five-minute-grooming-routine"]["faq"] += [
+ ("How long until I see results?", "Most men notice calmer, less shiny skin within one to two weeks of washing and moisturizing every day. The SPF pays off over years, not weeks."),
+ ("Is it worth buying an expensive cleanser?", "Not at the start. A basic cleanser from a pharmacy brand does the job well. Spend money on the trimmer first, since it changes how you look the most."),
+]
+EXP["game-night-setup"]["sections"].insert(2, ("Five games worth owning", """<ul>
+<li><strong>A poker set:</strong> the backbone of any regular game night, for four to eight players.</li>
+<li><strong>Codenames:</strong> the best team party game for mixed groups. Easy to learn, endlessly replayable.</li>
+<li><strong>Catan:</strong> the classic trading and building game for three or four players who want something with a bit of strategy.</li>
+<li><strong>A plain deck of cards:</strong> covers Hearts, Spades, Rummy and a dozen drinking games when the night gets loose.</li>
+<li><strong>A trivia game:</strong> good for the end of the night, when the group is big and nobody wants to learn new rules.</li>
+</ul>
+<p>Five boxes are enough. More than that and nobody can decide what to play.</p>"""))
+EXP["offline-hobbies-for-men"]["faq"] += [
+ ("Can I pick up more than one hobby?", "Yes, but start one at a time. Give the first a month to become a habit before adding a second."),
+ ("What hobby works best in a small apartment?", "Chess, cooking, film photography and vinyl all fit easily. Woodworking can too, if you stick to hand tools and small projects."),
+]
+EXP["grinch-nfl-gift-guide"]["sections"].insert(4, ("Make the unwrapping part of the gift", """<p>Presentation turns a hoodie into a moment. A few easy ideas:</p>
+<ul>
+<li><strong>Wrap it in his team's colors.</strong> Plain paper in two colors with matching ribbon looks better than any printed holiday roll.</li>
+<li><strong>Hide the small stuff.</strong> Put the keychain in a hoodie pocket or the socks inside the sweater sleeve so he finds a second gift.</li>
+<li><strong>Time it to kickoff.</strong> If his team plays on Christmas weekend, give it the morning of the game so he can wear it straight away.</li>
+<li><strong>Write a short note.</strong> Something like \"for the guy who'd rather watch football than decorate\" makes it personal in one line.</li>
+</ul>
+<p>If you're mailing it, order it straight to his address with a gift receipt and a gift message, and pick a delivery date that lands before the game, not after.</p>"""))
+EXP["grinch-nfl-gift-guide"]["faq"].append(("Are there options for kids too?", "Yes. The plush and the blind box charms work well for kids, and many items come in youth sizes, so the whole family can match on game day."))
+
+EXP["grinch-nfl-gift-guide"]["faq"] += [
+ ("What if his team gets knocked out of the playoff race?", "He'll still wear it. The Grinch is grumpy anyway, so a losing season fits the mood. The hoodie and crewneck stay in rotation all winter, wins or losses."),
+ ("Can I return it if I pick the wrong team?", "Most items follow Amazon's standard return window. Check the return policy on the product page, and include a gift receipt in case he wants to swap sizes or teams."),
+]

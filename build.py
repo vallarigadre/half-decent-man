@@ -10,7 +10,7 @@ def L(slug, pid, default):
     return u if u.startswith("https://") else default
 
 SITE = "https://halfdecentman.com"
-STORE = "https://www.amazon.com/stores/page/E6ECDA05-8558-4A41-BE1B-2CF986C3284A?tag=creativedi03c-20"
+STORE = "https://www.amazon.com/stores/page/E6ECDA05-8558-4A41-BE1B-2CF986C3284A?tag=halfdecentman-20"
 
 def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg"):
     nav = [("Style", "/style/"), ("Grooming", "/grooming/"), ("Hobbies", "/hobbies/"), ("Hosting", "/hosting/"), ("About", "/about/")]
@@ -60,6 +60,27 @@ def write(rel, html):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w").write(html)
 
+from posts import POSTS, amz
+from picks import pick, dp
+from expand import EXP
+
+def alt_html(slug, n):
+    a = EXP.get(slug, {}).get("alts", {}).get(n)
+    if not a:
+        return ""
+    lab, name, asin, why = a
+    return f'<p class="pick alt"><span class="best">{lab}</span><br><strong>{name}</strong><br>{why}</p>\n<p><a class="btn ghost" href="{L(slug, f"item-{n}-alt", dp(asin))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
+
+def extra_sections(slug):
+    e = EXP.get(slug, {})
+    out = "".join(f"<h2>{h}</h2>\n{html}\n" for h, html in e.get("sections", []))
+    if e.get("faq"):
+        out += "<h2>Quick answers</h2>\n" + "".join(f"<h3>{q}</h3>\n<p>{a}</p>\n" for q, a in e["faq"])
+        import json as _j
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}
+        out += '<script type="application/ld+json">' + _j.dumps(ld) + '</script>\n'
+    return out
+
 POST_URL = "/posts/grinch-nfl-gift-guide/"
 POST_TITLE = "The Grinch x NFL Gift Guide: 9 Picks for the Guy Who Hates Christmas but Loves His Team"
 POST_DESC = "The Grinch x NFL collection covers all 32 teams. Here are the 9 best picks, from the ugly holiday sweater to Santa hats and socks, and who each one is for."
@@ -106,7 +127,7 @@ post_body = f"""
 <div class="post-head narrow">
 <div class="kicker">Style · Gift Guides</div>
 <h1>{POST_TITLE}</h1>
-<div class="meta">By Half Decent Man · December 2026 · 6 min read</div>
+<div class="meta">By Half Decent Man · December 2026 · 8 min read</div>
 </div>
 <div class="post-hero"><div class="ph"><img src="/images/grinch-hero.jpg" alt="Man on a leather sofa in a green and red holiday sweater with a Christmas tree behind him" onerror="this.remove()"></div></div>
 <div class="post narrow">
@@ -138,6 +159,8 @@ post_body = f"""
 </ul>
 {ph("/images/grinch-snacks.jpg", "Game day snack spread with jalapeño poppers, guacamole and a lime margarita pitcher")}
 <hr>
+{extra_sections('grinch-nfl-gift-guide')}
+<hr>
 <h2>The bottom line</h2>
 <p>The Grinch x NFL collection is the rare holiday gift that a "not a Christmas person" guy will actually like. Pick his team, pick his vibe, and you're done shopping before halftime.</p>
 <div class="cta"><p>Order soon if you need it before Christmas, and check the delivery date on each product page.</p><a class="btn" href="{L('grinch-nfl-gift-guide', 'collection', STORE)}" target="_blank" rel="nofollow sponsored noopener">Shop the full Grinch x NFL collection</a></div>
@@ -147,8 +170,6 @@ post_body = f"""
 """
 write("posts/grinch-nfl-gift-guide/index.html", page(POST_TITLE, POST_DESC, post_body, POST_URL, "Style"))
 
-from posts import POSTS, amz
-from picks import pick, dp
 
 # ---------- generated posts ----------
 all_posts = []  # newest first: (url, title, desc, kicker, img, pillars)
@@ -159,10 +180,12 @@ for p in POSTS:
     mid = len(p["items"]) // 2
     for idx, (h, best, text, tip, label, q) in enumerate(p["items"]):
         t = f'<p class="tip">Half decent tip: {tip}</p>' if tip else ""
+        mtxt = EXP.get(p['slug'], {}).get("more", {}).get(idx+1)
+        more = f"<p>{mtxt}</p>" if mtxt else ""
         pk = pick(p['slug'], f'item-{idx+1}')
         if pk:
             href = L(p['slug'], f'item-{idx+1}', dp(pk[1]))
-            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn ghost" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a> <a class="more" href="{amz(q)}" target="_blank" rel="nofollow sponsored noopener">or see more {label}</a></p>'
+            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn ghost" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' + alt_html(p['slug'], idx+1)
         else:
             pk_html = f'<p><a class="btn ghost" href="{L(p["slug"], f"item-{idx+1}", amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>'
         item_img = f'<figure class="item"><div class="ph"><img src="/images/{p["slug"]}-item-{idx+1}.jpg" alt="{label[0].upper() + label[1:]}" loading="lazy" onerror="this.closest(\'figure\').remove()"></div></figure>'
@@ -171,6 +194,7 @@ for p in POSTS:
 <span class="best">Best for</span>
 <p><strong>{best}</strong></p>
 <p>{text}</p>
+{more}
 {t}
 {pk_html}""")
         if idx == mid - 1 and len(imgs) > 1:
@@ -191,7 +215,7 @@ for p in POSTS:
 </div>
 <div class="post-hero"><div class="ph"><img src="{imgs[0]}" alt="{p['images'][0][0]}" onerror="this.remove()"></div></div>
 <div class="post narrow">
-{''.join(f'<p>{x}</p>' for x in p['intro'])}
+{''.join(f'<p>{x}</p>' for x in p['intro'] + EXP.get(p['slug'], {}).get('intro', []))}
 <hr>
 {''.join(blocks)}
 <hr>
@@ -199,8 +223,11 @@ for p in POSTS:
 {extra}
 {ph(imgs[2], p['images'][2][0]) if len(imgs) > 2 else ''}
 <hr>
+{extra_sections(p['slug'])}
+<hr>
 <h2>The bottom line</h2>
 <p>{p['outro']}</p>
+{('<p>' + EXP[p['slug']]['outro'] + '</p>') if EXP.get(p['slug'], {}).get('outro') else ''}
 <p class="disclose">Half Decent Man is reader-supported. As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
 </div>
 </article>"""
