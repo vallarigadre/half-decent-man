@@ -415,3 +415,64 @@ EXP["grinch-nfl-gift-guide"]["faq"] += [
  ("What if his team gets knocked out of the playoff race?", "He'll still wear it. The Grinch is grumpy anyway, so a losing season fits the mood. The hoodie and crewneck stay in rotation all winter, wins or losses."),
  ("Can I return it if I pick the wrong team?", "Most items follow Amazon's standard return window. Check the return policy on the product page, and include a gift receipt in case he wants to swap sizes or teams."),
 ]
+
+# ------------------------------------------------------------------ bar cart
+EXP["home-bar-cart-new-years-eve"] = {
+ "intro": [
+  "One thing to settle first: a bar cart is a self-serve station, not a museum. The best ones look good, but they're built around what guests actually do. They walk up, grab a glass, add ice, pour something and walk away. If they can do that without asking you a single question, the cart is working.",
+  "Every piece below has a main pick and a second option, either cheaper, nicer or a good pairing, so you can build the cart to fit your space and budget. If you're starting from zero, buy items 1, 2, 3 and 7 first. That's enough to make real drinks on New Year's Eve, and the rest can come later.",
+ ],
+ "more": {
+  1: "Measure the spot before you order. Most carts are around 30 inches wide and 15 to 18 inches deep, which fits beside a sofa, under a window or at the end of a hallway. Check that the wheels lock, because a cart full of glass rolling toward the dog is not the party trick you want. A top shelf with a rail or lip keeps bottles in place when someone bumps it.",
+  2: "A kit is the cheapest way to get every tool at once, and it saves you from buying a shaker, then a strainer, then realizing you need a muddler. The three-piece cobbler style has a built-in strainer and is easiest for beginners. A Boston shaker (two tins, or a tin and a glass) is what most bartenders use: it's faster and easier to clean, but it takes a few tries to get the seal right.",
+  3: "Most classic recipes are written in ounces: two ounces of spirit, three quarters of an ounce of citrus, three quarters of an ounce of syrup. A double jigger with interior lines handles all of those without guessing. Keep it standing in the mixing glass or next to the shaker so it doesn't vanish into a drawer.",
+  4: "The rule is simple: shake anything with juice, cream or egg, and stir anything that's all spirits. Stirring chills and dilutes the drink gently, so it stays clear instead of cloudy. If you only ever drink Old Fashioneds and Manhattans, the mixing glass is the tool you'll use most, and a heavy one is easier to stir in because it doesn't slide around.",
+  5: "Look for a glass that holds around 10 to 12 ounces with a thick, heavy base. That size fits a two-inch cube with room for the drink, and the weight makes it feel solid in your hand. Clear glass with a simple shape looks the best on a cart and goes with everything you'll ever pour into it.",
+  6: "Coupes hold less than wine glasses, usually 5 to 8 ounces, which is exactly right for a toast or a cocktail served up. Chill them in the freezer for 10 minutes before you pour, and the drink stays cold all the way down. Buy one per guest for midnight, or borrow a few if your group is big.",
+  7: "Silicone trays are the easiest way to make large cubes. They pop out cleanly, and a tray with a lid keeps freezer smells out of the ice. For the party, freeze a few batches over two days and store the finished cubes in a zip bag so the trays are free for the next round.",
+  8: "Fill the bucket right before guests arrive and set the tongs beside it. A double-wall bucket slows melting, so you'll top it up maybe once or twice in a night instead of every half hour. Keep a second bag of regular ice in the freezer for shaking, since you don't want to use your nice big cubes in the shaker.",
+  9: "Fresh juice is the single biggest difference between a homemade cocktail that tastes fine and one that tastes great. Plan on roughly one lime per margarita or daiquiri, and about one lemon for every two whiskey sours. Cut them in half before the party so squeezing takes seconds.",
+ },
+ "alts": {
+  1: ("Alternative", "VEVOR 3-Tier Bar Cart with Glass Shelves and Wine Rack", "B0BXL29MT4", "Adds a wine rack and glass holders, so bottles and stemware have their own spot."),
+  2: ("Alternative", "Perjoy 16-Piece Boston Shaker Bartender Kit", "B08R8D71T8", "The two-tin Boston style most bartenders use, plus extra tools."),
+  3: ("Upgrade", "Cocktail Kingdom Japanese Style Jigger, 1 oz / 2 oz", "B008XPFQJ4", "A slim, precise jigger from a bar-supply brand that pros use."),
+  4: ("Alternative", "Barillio 20 oz Crystal Mixing Glass with Bamboo Stand", "B08BFNFMQQ", "Comes with a stand that keeps the spoon and strainer together on the shelf."),
+  5: ("Budget pick", "Libbey Classic Old Fashioned Glasses, 4-Piece", "B001XOBN3A", "Simple, sturdy rocks glasses that can handle a party."),
+  6: ("Budget pick", "LAV Small Champagne Coupe Glasses, Set of 4", "B08LQC4XXS", "A cheaper set if you need enough coupes for a crowd."),
+  7: ("Upgrade", "Berlinzo Clear Ice Ball Maker", "B08PFHQPG9", "Makes clear ice spheres for the whiskey drinkers in your group."),
+  8: ("Pair it with", "Cilio Stainless Steel Champagne Sealer, Pack of 3", "B011VCB73E", "Keeps leftover bubbles fizzy after midnight."),
+  9: ("Pair it with", "OXO Good Grips Citrus Zester with Channel Knife", "B07L5D4L5Y", "Cuts long citrus twists for garnishing Old Fashioneds and martinis."),
+ },
+ "sections": [
+  ("How to arrange the cart", """<p>Think of it in three shelves, top to bottom, sorted by how often people reach for things.</p>
+<ul>
+<li><strong>Top shelf:</strong> the working area. Ice bucket, tongs, shaker, jigger, mixing glass, a small cutting board and a bowl of cut citrus. This is where drinks get made, so keep some open space.</li>
+<li><strong>Middle shelf:</strong> the bottles you'll pour most, plus bitters and a bottle of simple syrup. Labels facing out so guests can find what they want.</li>
+<li><strong>Bottom shelf:</strong> glasses upside down on a towel, napkins, backup mixers and the champagne once it's out of the fridge.</li>
+</ul>
+<p>Add one lamp nearby or a small battery candle on the top shelf. A cart in a dark corner looks like storage. A cart in warm light looks like a bar.</p>"""),
+  ("Three easy drinks to make all night", """<p>Learn three recipes and you can serve almost anyone. Each uses the tools above and the bottles on the list.</p>
+<ul>
+<li><strong>Old Fashioned (stirred):</strong> 2 oz bourbon or rye, 1/4 oz simple syrup, 2 dashes Angostura bitters. Stir with ice, strain over a big cube, and twist an orange peel over the top.</li>
+<li><strong>Margarita (shaken):</strong> 2 oz tequila, 1 oz fresh lime juice, 3/4 oz orange liqueur or simple syrup. Shake hard with ice and strain over fresh ice.</li>
+<li><strong>French 75 (for midnight):</strong> 1 oz gin, 1/2 oz fresh lemon juice, 1/2 oz simple syrup. Shake with ice, strain into a coupe and top with champagne.</li>
+</ul>
+<p>Write the three recipes on a small card and prop it on the cart. Guests who want to make their own will, and the ones who don't will hand you their glass.</p>"""),
+  ("Mistakes to avoid", """<ul>
+<li><strong>Too many bottles.</strong> A crowded cart is hard to use and looks messy. Six to eight bottles is plenty.</li>
+<li><strong>Running out of ice.</strong> Plan on about one pound per guest for a full evening, more if you're shaking drinks.</li>
+<li><strong>Warm champagne.</strong> Give it at least three hours in the fridge, or 30 minutes in an ice bucket with ice and water.</li>
+<li><strong>Forgetting the non-drinkers.</strong> Keep sparkling water, ginger beer and limes on the cart so anyone can make something that feels like a real drink.</li>
+<li><strong>Putting the cart in a tight spot.</strong> If two people can't stand at it at once, it's in the wrong place.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("What do I need for a basic home bar cart?", "A cart, a shaker kit, a jigger, a mixing glass, rocks glasses, good ice and an ice bucket. Add coupes for the champagne toast and a citrus juicer for fresh juice."),
+  ("How many bottles should I put on a bar cart?", "Six to eight is the sweet spot: a whiskey, gin, vodka, tequila, sweet vermouth and a bitter liqueur like Campari, plus bitters and mixers."),
+  ("How much champagne do I need for New Year's Eve?", "One standard bottle pours about five or six glasses. Plan on one bottle for every four to six guests for the midnight toast, more if it's the main drink of the night."),
+  ("Should I use coupes or flutes?", "Either works. Flutes keep bubbles longer, while coupes feel more festive and double as cocktail glasses, which makes them more useful on a cart."),
+  ("How do I keep the bar cart from looking cluttered?", "Group things by shelf, keep the top shelf for tools and ice, and leave some empty space. A tray on the top shelf also corrals small tools so they don't spread out."),
+ ],
+ "outro": "Once it's set up, the cart stays useful long after New Year's Day. It's the same setup for game nights, birthdays and the next time friends drop by on a Friday. Set it up once, keep it stocked, and hosting stops feeling like a project.",
+}

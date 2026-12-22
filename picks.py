@@ -7,6 +7,17 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ "home-bar-cart-new-years-eve": {
+  "item-1": ("Silverwood Collier 3-Tier Square Bar Cart, Gold", "B074G9NRTN"),
+  "item-2": ("Barillio 10-Piece Bartender Kit with Bamboo Stand", "B09B9LQWHV"),
+  "item-3": ("OXO SteeL Double Jigger", "B0036X4YOG"),
+  "item-4": ("Cork & Mill Cocktail Mixing Glass Set, 24 oz", "B07Q5BHS5D"),
+  "item-5": ("JoyJolt Sidney Double Old Fashioned Glasses, Set of 4", "B0FSNGQNHN"),
+  "item-6": ("Godinger Champagne Coupe Glasses", "B07JVJ3R4P"),
+  "item-7": ("Tovolo King Cube 2 Inch Ice Tray with Lid", "B0846LZ59M"),
+  "item-8": ("OXO Good Grips Double Wall Ice Bucket with Tongs and Garnish Tray", "B016BA0A3Y"),
+  "item-9": ("Chef'n FreshForce Handheld Citrus Juicer", "B002XOB0P0"),
+ },
  "holiday-party-outfits-for-men": {
   "item-1": ("WEEN CHARM Velvet Blazer, Slim Fit, Green", "B07WG5ST32"),
   "item-2": ("Amazon Essentials Soft Touch Cotton Blend Turtleneck", "B08617NZ3Q"),
