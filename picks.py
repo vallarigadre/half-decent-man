@@ -7,6 +7,7 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+    'best-beats-headphones-for-men': {'item-1': ('Beats 360 Wireless Over-Ear Headphones, Black with Black Knit Cushions', 'B0HBZPBVQJ'), 'item-2': ('Beats Studio Pro Wireless Noise Cancelling Headphones, Black', 'B0C8PR4W22'), 'item-3': ('Beats Powerbeats Pro 2 Wireless Earbuds', 'B0DT2LTRL7'), 'item-4': ('Beats Studio Buds+ Noise Cancelling Earbuds, Black/Gold', 'B0C2W1KLSS'), 'item-5': ('Beats Pill Portable Bluetooth Speaker, Matte Black', 'B0D4SX9RC6')},
  "home-bar-cart-new-years-eve": {
   "item-1": ("Silverwood Collier 3-Tier Square Bar Cart, Gold", "B074G9NRTN"),
   "item-2": ("Barillio 10-Piece Bartender Kit with Bamboo Stand", "B09B9LQWHV"),
