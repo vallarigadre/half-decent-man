@@ -29,3 +29,7 @@ The Half Decent Man Link Swap page saves your SiteStripe links and starts the sw
 ```
 
 Product ids: `item-1`, `item-2` and so on in the order they appear in the post, `extra` for the extra button at the end of a post, and `collection` for the Grinch guide's two "Shop the full collection" buttons.
+
+## Product images
+
+Every pick card shows Amazon's official product photo for its ASIN. The page asks `/api/covers` (in `functions/api/covers.js`), which gets the image address from The Bookish Girl's image service (Amazon Creators API, refreshed every 23 hours as Amazon requires). Images load straight from Amazon and link to the product. If an image isn't available, the card shows without one.

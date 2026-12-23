@@ -51,6 +51,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg", them
 </div></footer>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(/amazon\\.com|amzn\\.to|a\\.co\\//.test(h)&&window.gtag){{gtag('event','affiliate_click',{{link_url:h,link_text:(a.innerText||'').trim().slice(0,100),page_path:location.pathname}});}}}});</script>
 <script defer src="https://blog.thebookishgirl.in/t.js" data-site="hdm" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
+<script>(function(){{var c=document.querySelectorAll(".prod-img[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){{a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)}});fetch("/api/covers?asins="+a.join(",")).then(function(r){{return r.ok?r.json():{{}}}}).then(function(m){{c.forEach(function(e){{var u=m[e.dataset.asin];if(!u)return;var i=new Image();i.onload=function(){{i.alt="";e.appendChild(i);e.closest(".prod").classList.add("has-img")}};i.src=u}})}})["catch"](function(){{}})}})();</script>
 </body>
 </html>
 """
@@ -64,12 +65,19 @@ from posts import POSTS, amz
 from picks import pick, dp
 from expand import EXP
 
+def prod_card(label, name, why, href, asin, solid=True):
+    btn = "btn" if solid else "btn ghost"
+    why_html = f'<span class="why">{why}</span>' if why else ""
+    return (f'<div class="prod"><a class="prod-img" data-asin="{asin}" href="{href}" target="_blank" rel="nofollow sponsored noopener" aria-hidden="true" tabindex="-1"></a>'
+            f'<div class="prod-info"><span class="best">{label}</span><strong>{name}</strong>{why_html}'
+            f'<a class="{btn}" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></div></div>')
+
 def alt_html(slug, n):
     a = EXP.get(slug, {}).get("alts", {}).get(n)
     if not a:
         return ""
     lab, name, asin, why = a
-    return f'<p class="pick alt"><span class="best">{lab}</span><br><strong>{name}</strong><br>{why}</p>\n<p><a class="btn ghost" href="{L(slug, f"item-{n}-alt", dp(asin))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
+    return prod_card(lab, name, why, L(slug, f"item-{n}-alt", dp(asin)), asin, solid=False)
 
 def extra_sections(slug):
     e = EXP.get(slug, {})
@@ -185,7 +193,7 @@ for p in POSTS:
         pk = pick(p['slug'], f'item-{idx+1}')
         if pk:
             href = L(p['slug'], f'item-{idx+1}', dp(pk[1]))
-            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' + alt_html(p['slug'], idx+1)
+            pk_html = prod_card("Our pick", pk[0], "", href, pk[1]) + alt_html(p['slug'], idx+1)
         else:
             pk_html = f'<p><a class="btn ghost" href="{L(p["slug"], f"item-{idx+1}", amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>'
         item_img = f'<figure class="item"><div class="ph"><img src="/images/{p["slug"]}-item-{idx+1}.jpg" alt="{label[0].upper() + label[1:]}" loading="lazy" onerror="this.closest(\'figure\').remove()"></div></figure>'
@@ -203,7 +211,7 @@ for p in POSTS:
     if p["extra_link"]:
         ek = pick(p['slug'], 'extra')
         if ek:
-            extra += f'<p class="pick"><span class="best">Our pick</span><br><strong>{ek[0]}</strong></p><p><a class="btn" href="{L(p["slug"], "extra", dp(ek[1]))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
+            extra += prod_card("Our pick", ek[0], "", L(p["slug"], "extra", dp(ek[1])), ek[1])
         else:
             extra += f'<p><a class="btn ghost" href="{L(p["slug"], "extra", amz(p["extra_link"][1]))}" target="_blank" rel="nofollow sponsored noopener">{p["extra_link"][0]}</a></p>'
     body = f"""
