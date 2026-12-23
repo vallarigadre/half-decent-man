@@ -185,7 +185,7 @@ for p in POSTS:
         pk = pick(p['slug'], f'item-{idx+1}')
         if pk:
             href = L(p['slug'], f'item-{idx+1}', dp(pk[1]))
-            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn ghost" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' + alt_html(p['slug'], idx+1)
+            pk_html = f'<p class="pick"><span class="best">Our pick</span><br><strong>{pk[0]}</strong></p>\n<p><a class="btn" href="{href}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' + alt_html(p['slug'], idx+1)
         else:
             pk_html = f'<p><a class="btn ghost" href="{L(p["slug"], f"item-{idx+1}", amz(q))}" target="_blank" rel="nofollow sponsored noopener">Shop {label}</a></p>'
         item_img = f'<figure class="item"><div class="ph"><img src="/images/{p["slug"]}-item-{idx+1}.jpg" alt="{label[0].upper() + label[1:]}" loading="lazy" onerror="this.closest(\'figure\').remove()"></div></figure>'
@@ -203,7 +203,7 @@ for p in POSTS:
     if p["extra_link"]:
         ek = pick(p['slug'], 'extra')
         if ek:
-            extra += f'<p class="pick"><span class="best">Our pick</span><br><strong>{ek[0]}</strong></p><p><a class="btn ghost" href="{L(p["slug"], "extra", dp(ek[1]))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
+            extra += f'<p class="pick"><span class="best">Our pick</span><br><strong>{ek[0]}</strong></p><p><a class="btn" href="{L(p["slug"], "extra", dp(ek[1]))}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>'
         else:
             extra += f'<p><a class="btn ghost" href="{L(p["slug"], "extra", amz(p["extra_link"][1]))}" target="_blank" rel="nofollow sponsored noopener">{p["extra_link"][0]}</a></p>'
     body = f"""
