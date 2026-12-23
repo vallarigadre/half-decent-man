@@ -97,6 +97,18 @@ POST_DESC = "The Grinch x NFL collection covers all 32 teams. Here are the 9 bes
 def ph(src, alt):
     return f'<figure><div class="ph"><img src="{src}" alt="{alt}" loading="lazy" onerror="this.remove()"></div></figure>'
 
+GRINCH_PICKS = {
+    1: ("FOCO NFL Dr Seuss The Grinch Ugly Holiday Crew Neck Sweater", "B0HHQB2BLT"),
+    2: ("FOCO NFL The Grinch Stamp Team Logo Hoodie", "B0HQ7BQ667"),
+    3: ("FOCO NFL The Grinch Cover Crew Neck Sweatshirt", "B0HPCHG6KB"),
+    4: ("FOCO NFL The Grinch Stamp Team Logo T-Shirt", "B0HNTS3GXR"),
+    5: ("FOCO NFL Dr Seuss The Grinch Embroidered Santa Hat", "B0HHPPPW51"),
+    6: ("FOCO NFL Dr Seuss The Grinch Holiday Crew Socks", "B0HHQ99NKV"),
+    7: ("FOCO NFL Dr Seuss The Grinch Plush Bag Charm Keychain", "B0HJ4216XK"),
+    8: ("FOCO NFL The Grinch FOOCOOS Plush Bag Charm Blind Box", "B0HHP8KFN8"),
+    9: ("FOCO NFL Dr Seuss The Grinch 16 in Plush", "B0HHQ77YSK"),
+}
+
 def item(n, name, best, text, tip=None, linkname=None):
     t = f'<p class="tip">Half decent tip: {tip}</p>' if tip else ""
     return f"""<h2>{n}. {name}</h2>
@@ -104,7 +116,7 @@ def item(n, name, best, text, tip=None, linkname=None):
 <p><strong>{best}</strong></p>
 <p>{text}</p>
 {t}
-<p><a class="btn ghost" href="{L('grinch-nfl-gift-guide', f'item-{n}', STORE)}" target="_blank" rel="nofollow sponsored noopener">Shop {linkname or name.lower()}</a></p>"""
+{prod_card("Our pick", GRINCH_PICKS[n][0], "Choose his team on the Amazon page. Every NFL team is available.", L('grinch-nfl-gift-guide', f'item-{n}', STORE), GRINCH_PICKS[n][1])}"""
 
 items = [
     item(1, "The ugly holiday sweater", "The guy who gets dragged to the ugly sweater party every year and shows up in a plain hoodie.",
