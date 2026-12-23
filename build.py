@@ -12,7 +12,7 @@ def L(slug, pid, default):
 SITE = "https://halfdecentman.com"
 STORE = "https://www.amazon.com/stores/page/E6ECDA05-8558-4A41-BE1B-2CF986C3284A?tag=halfdecentman-20"
 
-def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg"):
+def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg", theme=""):
     nav = [("Style", "/style/"), ("Grooming", "/grooming/"), ("Hobbies", "/hobbies/"), ("Hosting", "/hosting/"), ("About", "/about/")]
     links = "".join(f'<a href="{u}"{" class=on" if n == active else ""}>{n}</a>' for n, u in nav)
     year = datetime.date.today().year
@@ -39,7 +39,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg"):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets.css">
 </head>
-<body>
+<body{' class="' + theme + '"' if theme else ''}>
 <header class="top"><div class="wrap">
 <a class="logo" href="/">Half Decent <span>Man</span></a>
 <nav>{links}</nav>
@@ -231,7 +231,7 @@ for p in POSTS:
 <p class="disclose">Half Decent Man is reader-supported. As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
 </div>
 </article>"""
-    write(f"posts/{p['slug']}/index.html", page(p["title"], p["desc"], body, url, p["pillar"], imgs[0]))
+    write(f"posts/{p['slug']}/index.html", page(p["title"], p["desc"], body, url, p["pillar"], imgs[0], p.get("theme", "")))
     all_posts.append((url, p["title"], p["desc"], p["kicker"], imgs[0], [p["pillar"]]))
 
 all_posts.append((POST_URL, POST_TITLE, POST_DESC, "Style · Gift Guides", "/images/grinch-hero.jpg", ["Style", "Hosting"]))

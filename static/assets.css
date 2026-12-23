@@ -92,3 +92,21 @@ footer a{color:var(--muted)}
 .post .pick{margin-top:18px}
 
 .post figure.item{margin:14px 0 18px}
+
+/* light (cream) theme: add "theme": "light" to a post */
+body.light{
+  --bg:#f7f3ec;
+  --bg-2:#efe9df;
+  --card:#ffffff;
+  --ink:#1f1b16;
+  --muted:#6f655a;
+  --line:#e2d9cb;
+  --accent:#8a6a3b;
+}
+body.light .top{background:rgba(247,243,236,.94)}
+body.light .post p,body.light .post li{color:#2e2924}
+body.light .post-hero .ph,body.light .post .ph{background:linear-gradient(135deg,#ece4d6,#e2d6c3)}
+body.light .btn{background:#1f1b16;color:#f7f3ec}
+body.light .btn:hover{background:#3a332b}
+body.light .btn.ghost{background:transparent;color:#1f1b16;border:1px solid #1f1b16}
+body.light .post a.more{color:var(--muted)}
