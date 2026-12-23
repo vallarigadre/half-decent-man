@@ -265,10 +265,10 @@ home = f"""
 <div class="grid">{''.join(card(*x[:5]) for x in rest)}</div>
 <h2 class="section-title">Explore</h2>
 <div class="pillars">
-<a href="/style/">Style<small>Outfits, fits and gear</small></a>
-<a href="/grooming/">Grooming<small>Skin, hair and scent</small></a>
-<a href="/hobbies/">Hobbies<small>Offline and worth it</small></a>
-<a href="/hosting/">Hosting<small>Game nights and bar carts</small></a>
+<a href="/style/"><img src="/images/winter-capsule-wardrobe-men-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Style<small>Outfits, fits and gear</small></span></a>
+<a href="/grooming/"><img src="/images/five-minute-grooming-routine-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Grooming<small>Skin, hair and scent</small></span></a>
+<a href="/hobbies/"><img src="/images/offline-hobbies-for-men-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Hobbies<small>Offline and worth it</small></span></a>
+<a href="/hosting/"><img src="/images/game-night-setup-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>Hosting<small>Game nights and bar carts</small></span></a>
 </div>
 </div>
 """
