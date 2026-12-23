@@ -42,6 +42,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg", them
 <body{' class="' + theme + '"' if theme else ''}>
 <header class="top"><div class="wrap">
 <a class="logo" href="/">Half Decent <span>Man</span></a>
+<button class="menu-btn" type="button" aria-label="Menu" onclick="this.closest('.top').classList.toggle('open')"><span></span><span></span><span></span></button>
 <nav>{links}</nav>
 </div></header>
 {body}
