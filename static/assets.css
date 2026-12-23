@@ -94,14 +94,24 @@ footer a{color:var(--muted)}
 
 /* product cards with official Amazon images */
 .post .prod{display:flex;gap:20px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:4px;padding:16px 18px;margin:16px 0}
-.post .prod-img{display:none;flex:0 0 120px;height:120px;align-items:center;justify-content:center;background:#fff}
-.post .prod-img img{max-width:120px;max-height:120px;width:auto;height:auto;object-fit:contain}
+.post .prod-img{display:none;flex:0 0 140px;height:140px;align-items:center;justify-content:center;background:#fff}
+.post .prod-img img{max-width:140px;max-height:140px;width:auto;height:auto;object-fit:contain}
 .post .prod.has-img .prod-img{display:flex}
 .post .prod-info{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
 .post .prod-info strong{font-size:16px;line-height:1.35}
 .post .prod-info .why{color:var(--muted);font-size:15px;line-height:1.5}
 .post .prod-info .btn{margin-top:8px}
-@media(max-width:520px){.post .prod{flex-direction:column;align-items:flex-start}.post .prod-img{flex-basis:auto;width:100%;height:160px}.post .prod-img img{max-height:160px;max-width:100%}}
+@media(max-width:560px){
+  .post .prod{display:grid;grid-template-columns:1fr;column-gap:14px;row-gap:4px;padding:14px;align-items:start}
+  .post .prod.has-img{grid-template-columns:96px 1fr}
+  .post .prod-info{display:contents}
+  .post .prod-img{grid-column:1;grid-row:1 / span 3;width:96px;height:96px;flex:none}
+  .post .prod-img img{max-width:96px;max-height:96px}
+  .post .prod-info .best,.post .prod-info strong,.post .prod-info .why{grid-column:-2}
+  .post .prod-info strong{font-size:15px}
+  .post .prod-info .why{font-size:14px}
+  .post .prod-info .btn{grid-column:1 / -1;margin-top:10px;align-self:stretch}
+}
 
 /* menu button (phones) */
 .menu-btn{display:none;background:none;border:0;padding:8px;margin:-8px -8px -8px 0;cursor:pointer}
@@ -133,8 +143,6 @@ footer a{color:var(--muted)}
   .post-hero{padding:0 20px;margin-bottom:32px}
   .post h2{font-size:25px;margin:40px 0 10px}
   .btn{display:block;text-align:center;padding:14px 18px}
-  .post .prod-info{width:100%}
-  .post .prod-info .btn{align-self:stretch}
   .cta{padding:24px 18px}
   .page{padding:40px 0 24px}
   .page h1{font-size:36px}
