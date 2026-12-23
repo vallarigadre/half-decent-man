@@ -51,7 +51,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg", them
 </div></footer>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(/amazon\\.com|amzn\\.to|a\\.co\\//.test(h)&&window.gtag){{gtag('event','affiliate_click',{{link_url:h,link_text:(a.innerText||'').trim().slice(0,100),page_path:location.pathname}});}}}});</script>
 <script defer src="https://blog.thebookishgirl.in/t.js" data-site="hdm" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
-<script>(function(){{var c=document.querySelectorAll(".prod-img[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){{a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)}});fetch("/api/covers?asins="+a.join(",")).then(function(r){{return r.ok?r.json():{{}}}}).then(function(m){{c.forEach(function(e){{var u=m[e.dataset.asin];if(!u)return;var i=new Image();i.onload=function(){{i.alt="";e.appendChild(i);e.closest(".prod").classList.add("has-img")}};i.src=u}})}})["catch"](function(){{}})}})();</script>
+<script>(function(){{var c=document.querySelectorAll(".prod-img[data-asin]");if(!c.length||!window.fetch)return;var a=[];c.forEach(function(e){{a.indexOf(e.dataset.asin)<0&&a.push(e.dataset.asin)}});for(var k=0;k<a.length;k+=10)fetch("/api/covers?asins="+a.slice(k,k+10).join(",")).then(function(r){{return r.ok?r.json():{{}}}}).then(function(m){{c.forEach(function(e){{var u=m[e.dataset.asin];if(!u||e.firstChild)return;var i=new Image();i.onload=function(){{i.alt="";e.appendChild(i);e.closest(".prod").classList.add("has-img")}};i.src=u}})}})["catch"](function(){{}})}})();</script>
 </body>
 </html>
 """
