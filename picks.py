@@ -7,6 +7,17 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ "winter-skincare-for-men": {
+  "item-1": ("CeraVe Hydrating Facial Cleanser, 16 oz", "B01MSSDEPK"),
+  "item-2": ("The Ordinary Hyaluronic Acid 2% + B5 Serum, 1 oz", "B01MYEZPC8"),
+  "item-3": ("CeraVe Moisturizing Cream, 16 oz", "B01N4LF19G"),
+  "item-4": ("EltaMD UV Clear Face Sunscreen SPF 46, 1.7 oz", "B002MSN3QQ"),
+  "item-5": ("Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant, 4 oz", "B00949CTQQ"),
+  "item-6": ("Aquaphor Lip Repair Ointment, 2 Pack", "B06XDCPYYL"),
+  "item-7": ("O'Keeffe's Working Hands Hand Cream, 3.4 oz Jar", "B00121UVU0"),
+  "item-8": ("Eucerin Advanced Repair Body Lotion, Fragrance Free, 16.9 oz", "B0185LWOZE"),
+  "item-9": ("LEVOIT Classic300S Smart Ultrasonic Humidifier, 6L", "B09C24TYGQ"),
+ },
     'best-beats-headphones-for-men': {'item-1': ('Beats 360 Wireless Over-Ear Headphones, Black with Black Knit Cushions', 'B0HBZPBVQJ'), 'item-2': ('Beats Studio Pro Wireless Noise Cancelling Headphones, Black', 'B0C8PR4W22'), 'item-3': ('Beats Powerbeats Pro 2 Wireless Earbuds', 'B0DT2LTRL7'), 'item-4': ('Beats Studio Buds+ Noise Cancelling Earbuds, Black/Gold', 'B0C2W1KLSS'), 'item-5': ('Beats Pill Portable Bluetooth Speaker, Matte Black', 'B0D4SX9RC6')},
  "home-bar-cart-new-years-eve": {
   "item-1": ("Silverwood Collier 3-Tier Square Bar Cart, Gold", "B074G9NRTN"),
