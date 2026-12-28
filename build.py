@@ -322,7 +322,7 @@ about = """<div class="narrow page about"><div class="kicker">About</div><h1>Abo
 <h2 id="disclosure">Affiliate disclosure</h2>
 <p>Half Decent Man is reader-supported. Some links on this site are affiliate links, including links to Amazon. As an Amazon Associate, we earn from qualifying purchases. If you buy through one of these links, we may earn a small commission at no extra cost to you. It never changes which products we recommend.</p>
 <h2 id="contact">Contact</h2>
-<p>Questions, corrections or a product we should look at? Email <a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a>.</p>
+<p>Questions, corrections or a product we should look at? Email <a href="mailto:blog.halfdecentman@gmail.com">blog.halfdecentman@gmail.com</a>.</p>
 </div>"""
 write("about/index.html", page("About | Half Decent Man", "Who writes Half Decent Man, how we pick products, and our affiliate disclosure.", about, "/about/", "About"))
 privacy = """<div class="narrow page about"><div class="kicker">Legal</div><h1>Privacy policy</h1>
@@ -347,7 +347,7 @@ privacy = """<div class="narrow page about"><div class="kicker">Legal</div><h1>P
 <h2>Changes</h2>
 <p>If this policy changes, we'll update the date at the top of this page.</p>
 <h2>Contact</h2>
-<p>Questions about privacy? Email <a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a>.</p>
+<p>Questions about privacy? Email <a href="mailto:blog.halfdecentman@gmail.com">blog.halfdecentman@gmail.com</a>.</p>
 </div>"""
 write("privacy/index.html", page("Privacy policy | Half Decent Man", "How Half Decent Man handles analytics, cookies and affiliate links.", privacy, "/privacy/"))
 
