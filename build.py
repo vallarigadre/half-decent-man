@@ -262,8 +262,10 @@ def card(u, t, d, k, img, cls="card"):
 <div class="ph"><img src="{img}" alt="" loading="lazy" onerror="this.remove()"></div>
 <div class="body"><div class="kicker">{k}</div><h3>{t}</h3><p>{d}</p></div></a>"""
 
-feat = all_posts[-1]  # Grinch stays featured during the holidays
-rest = all_posts[:-1]
+# Featured = the newest post that has its hero photo (so the top of the home page is never a grey box)
+_with_photo = [x for x in all_posts if os.path.exists(os.path.join("static", x[4].lstrip("/")))]
+feat = _with_photo[0] if _with_photo else all_posts[0]
+rest = [x for x in all_posts if x is not feat]
 home = f"""
 <section class="hero"><div class="wrap">
 <div class="kicker">Style · Grooming · Hobbies · Hosting</div>
