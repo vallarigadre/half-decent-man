@@ -48,7 +48,7 @@ def page(title, desc, body, path, active="", img="/images/grinch-hero.jpg", them
 {body}
 <footer><div class="wrap">
 <div>&copy; {year} Half Decent Man. Dress better. Host better. Mostly.</div>
-<div><a href="/about/">About</a> &nbsp;·&nbsp; <a href="/about/#disclosure">Affiliate disclosure</a></div>
+<div><a href="/about/">About</a> &nbsp;·&nbsp; <a href="/about/#disclosure">Affiliate disclosure</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy policy</a></div>
 </div></footer>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;if(/amazon\\.com|amzn\\.to|a\\.co\\//.test(h)&&window.gtag){{gtag('event','affiliate_click',{{link_url:h,link_text:(a.innerText||'').trim().slice(0,100),page_path:location.pathname}});}}}});</script>
 <script defer src="https://blog.thebookishgirl.in/t.js" data-site="hdm" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
@@ -148,7 +148,7 @@ post_body = f"""
 <div class="post-head narrow">
 <div class="kicker">Style · Gift Guides</div>
 <h1>{POST_TITLE}</h1>
-<div class="meta">By Half Decent Man · December 2026 · 8 min read</div>
+<div class="meta">By <a href="/about/#editor">V</a> · December 2026 · 8 min read</div>
 </div>
 <div class="post-hero"><div class="ph"><img src="/images/grinch-hero.jpg" alt="Man on a leather sofa in a green and red holiday sweater with a Christmas tree behind him" onerror="this.remove()"></div></div>
 <div class="post narrow">
@@ -186,6 +186,8 @@ post_body = f"""
 <p>The Grinch x NFL collection is the rare holiday gift that a "not a Christmas person" guy will actually like. Pick his team, pick his vibe, and you're done shopping before halftime.</p>
 <div class="cta"><p>Order soon if you need it before Christmas, and check the delivery date on each product page.</p><a class="btn" href="{L('grinch-nfl-gift-guide', 'collection', STORE)}" target="_blank" rel="nofollow sponsored noopener">Shop the full Grinch x NFL collection</a></div>
 <p class="disclose">Half Decent Man is reader-supported. As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
+<div class="author-box"><div class="author-mark">V</div><div><span class="best">Written by</span><strong>V, editor of Half Decent Man</strong><p>V spent ten years in fashion buying, sourcing and merchandise planning, including menswear for brands like U.S. Polo Assn. and Flying Machine. She knows what makes something worth the money: fabric, fit, how it's made and what it should cost. <a href="/about/">How we pick products</a></p></div></div>
+<!--RELATED-->
 </div>
 </article>
 """
@@ -232,7 +234,7 @@ for p in POSTS:
 <div class="post-head narrow">
 <div class="kicker">{p['kicker']}</div>
 <h1>{p['title']}</h1>
-<div class="meta">By Half Decent Man · {p['date']} · {p['read']}</div>
+<div class="meta">By <a href="/about/#editor">V</a> · {p['date']} · {p['read']}</div>
 </div>
 <div class="post-hero"><div class="ph"><img src="{imgs[0]}" alt="{p['images'][0][0]}" onerror="this.remove()"></div></div>
 <div class="post narrow">
@@ -250,6 +252,8 @@ for p in POSTS:
 <p>{p['outro']}</p>
 {('<p>' + EXP[p['slug']]['outro'] + '</p>') if EXP.get(p['slug'], {}).get('outro') else ''}
 <p class="disclose">Half Decent Man is reader-supported. As an Amazon Associate, we earn from qualifying purchases at no extra cost to you.</p>
+<div class="author-box"><div class="author-mark">V</div><div><span class="best">Written by</span><strong>V, editor of Half Decent Man</strong><p>V spent ten years in fashion buying, sourcing and merchandise planning, including menswear for brands like U.S. Polo Assn. and Flying Machine. She knows what makes something worth the money: fabric, fit, how it's made and what it should cost. <a href="/about/">How we pick products</a></p></div></div>
+<!--RELATED-->
 </div>
 </article>"""
     write(f"posts/{p['slug']}/index.html", page(p["title"], p["desc"], body, url, p["pillar"], imgs[0], p.get("theme", "")))
@@ -300,20 +304,71 @@ for name, (slug, blurb) in pillars.items():
     inner = f'<div class="grid">{"".join(card(*x[:5]) for x in ps)}</div>' if ps else '<div class="empty">First posts are on the way.</div>'
     body = f"""<div class="wrap page"><div class="kicker">Half Decent Man</div><h1>{name}</h1><p style="color:var(--muted);max-width:560px">{blurb}</p>{inner}</div>"""
     write(f"{slug}/index.html", page(f"{name} | Half Decent Man", blurb, body, f"/{slug}/", name))
-about = """<div class="narrow page"><div class="kicker">About</div><h1>About Half Decent Man</h1>
-<p>Half Decent Man is for guys who want to dress a little better, look after themselves, pick up a hobby that doesn't involve a screen, and host friends without panicking. No alpha nonsense, no $900 jackets. Just honest picks and easy upgrades.</p>
-<p>We cover four things: style, grooming, hobbies and hosting.</p>
-<h2 id="disclosure" style="font-family:var(--serif);margin-top:48px">Affiliate disclosure</h2>
-<p>Half Decent Man is reader-supported. Some links on this site are affiliate links, including links to Amazon. As an Amazon Associate, we earn from qualifying purchases. This doesn't change the price you pay.</p>
+about = """<div class="narrow page about"><div class="kicker">About</div><h1>About Half Decent Man</h1>
+<p>Half Decent Man is for guys who want to dress a little better, look after themselves, pick up a hobby that doesn't involve a screen, and host friends without panicking. No alpha nonsense, no $900 jackets. Just honest picks and easy upgrades that make a real difference.</p>
+<p>We cover four things: <a href="/style/">style</a>, <a href="/grooming/">grooming</a>, <a href="/hobbies/">hobbies</a> and <a href="/hosting/">hosting</a>. Every guide is written to answer one question properly: what should I actually buy or do, and why?</p>
+<h2 id="editor">Who writes it</h2>
+<div class="author-box"><div class="author-mark">V</div><div><span class="best">Editor</span><strong>V</strong><p>V spent ten years in fashion and retail buying, sourcing and merchandise planning, including menswear for brands like U.S. Polo Assn. and Flying Machine, and later led planning at one of India's biggest e-commerce retailers. That work is mostly about one thing: knowing which products are worth the money and which ones come back as returns. Half Decent Man puts that eye to work on the things guys actually buy, from a winter coat to a bar cart.</p></div></div>
+<h2 id="how-we-pick">How we pick products</h2>
+<ul>
+<li><strong>We start with the job, not the product.</strong> Every guide begins with what you're trying to do: look sharp at a party, fix dry skin, host six people. Then we find the things that do that job well.</li>
+<li><strong>We look at what matters.</strong> Materials, fit, build quality, specs, sizing notes, warranty, and what buyers say after weeks of use, especially the complaints.</li>
+<li><strong>We favor brands that are easy to buy and easy to return.</strong> Widely available products from established brands, mostly on Amazon with fast shipping.</li>
+<li><strong>We give you two options.</strong> A main pick and a second pick that's cheaper, nicer or a better fit for a certain kind of guy.</li>
+<li><strong>We say who should skip it.</strong> If a product isn't right for you, the guide says so.</li>
+<li><strong>We don't take payment for placement.</strong> No brand can pay to be in a guide. We have not personally tested every product, so we never claim to have; our picks come from research and product know-how.</li>
+<li><strong>We update guides.</strong> When a product is discontinued, gets worse or a better option comes out, we change the pick.</li>
+</ul>
+<h2 id="disclosure">Affiliate disclosure</h2>
+<p>Half Decent Man is reader-supported. Some links on this site are affiliate links, including links to Amazon. As an Amazon Associate, we earn from qualifying purchases. If you buy through one of these links, we may earn a small commission at no extra cost to you. It never changes which products we recommend.</p>
+<h2 id="contact">Contact</h2>
+<p>Questions, corrections or a product we should look at? Email <a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a>.</p>
 </div>"""
-write("about/index.html", page("About | Half Decent Man", "What Half Decent Man is about, plus our affiliate disclosure.", about, "/about/", "About"))
+write("about/index.html", page("About | Half Decent Man", "Who writes Half Decent Man, how we pick products, and our affiliate disclosure.", about, "/about/", "About"))
+privacy = """<div class="narrow page about"><div class="kicker">Legal</div><h1>Privacy policy</h1>
+<p><em>Last updated: December 28, 2026</em></p>
+<p>This policy explains what information Half Decent Man (halfdecentman.com) collects when you visit, and how it's used. The short version: we don't ask for your name or email, and we don't sell anything about you.</p>
+<h2>What we collect</h2>
+<ul>
+<li><strong>Google Analytics.</strong> We use Google Analytics to understand how many people visit, which pages they read and roughly where visits come from (for example, Pinterest or Google). Google Analytics uses cookies and collects information such as your device type, browser, approximate location and pages viewed. It does not give us your name. You can learn how Google uses this data at <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">policies.google.com/technologies/partner-sites</a> and opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow">Google Analytics opt-out add-on</a>.</li>
+<li><strong>Our own visit counter.</strong> The site keeps simple anonymous counts of page views, finished reads and clicks on product links. These counts are totals only. They don't use cookies and don't identify you.</li>
+<li><strong>Hosting logs.</strong> Our host, Cloudflare, processes standard technical information such as your IP address to deliver the site and protect it from abuse.</li>
+</ul>
+<h2>Amazon and other affiliate links</h2>
+<p>When you click a product link, you leave this site and go to Amazon. Amazon may set cookies to know that you came from Half Decent Man, so we can earn a commission if you buy. What Amazon collects is covered by Amazon's own privacy notice. Product images on this site load from Amazon's servers.</p>
+<h2>What we don't do</h2>
+<ul>
+<li>We don't sell or rent your personal information.</li>
+<li>We don't run third-party ad networks on this site.</li>
+<li>We don't knowingly collect information from children under 13.</li>
+</ul>
+<h2>Your choices</h2>
+<p>You can block or delete cookies in your browser settings, use private browsing, or install the Google Analytics opt-out add-on. The site works the same without cookies.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we'll update the date at the top of this page.</p>
+<h2>Contact</h2>
+<p>Questions about privacy? Email <a href="mailto:creativedigitalstory@gmail.com">creativedigitalstory@gmail.com</a>.</p>
+</div>"""
+write("privacy/index.html", page("Privacy policy | Half Decent Man", "How Half Decent Man handles analytics, cookies and affiliate links.", privacy, "/privacy/"))
+
+# Related posts at the end of every post: same section first, then newest, three in all
+def related_for(u, pillars_of):
+    same = [x for x in all_posts if x[0] != u and set(x[5]) & set(pillars_of)]
+    others = [x for x in all_posts if x[0] != u and x not in same]
+    pick = (same + others)[:3]
+    cards = "".join(card(*x[:5]) for x in pick)
+    return f'<section class="related"><h2>Keep reading</h2><div class="grid">{cards}</div></section>'
+for x in all_posts:
+    fp = os.path.join(ROOT, x[0].strip("/"), "index.html")
+    html = open(fp).read()
+    open(fp, "w").write(html.replace("<!--RELATED-->", related_for(x[0], x[5])))
 
 write("404.html", page("Page not found | Half Decent Man", "Page not found.",
       '<div class="narrow page" style="text-align:center"><h1>Well, that\'s not decent.</h1><p>This page doesn\'t exist.</p><a class="btn" href="/">Back home</a></div>', "/404.html"))
 
 write("favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#141210"/><text x="32" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#c8a26a" font-style="italic">hd</text></svg>')
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-urls = ["/"] + [x[0] for x in all_posts] + ["/style/", "/grooming/", "/hobbies/", "/hosting/", "/about/"]
+urls = ["/"] + [x[0] for x in all_posts] + ["/style/", "/grooming/", "/hobbies/", "/hosting/", "/about/", "/privacy/"]
 IMGNAMES = ["grinch-hero.jpg","grinch-flatlay.jpg","grinch-watch-party.jpg","grinch-snacks.jpg"] + [f"{p['slug']}-{i+1}.jpg" for p in POSTS for i in range(len(p['images']))]
 today = datetime.date.today().isoformat()
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
