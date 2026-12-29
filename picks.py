@@ -7,6 +7,14 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ 'home-gym-small-apartment': {'item-1': ('BowFlex Results Series 552 SelectTech Dumbbells (Pair)', 'B0G6Z84TQM'),
+ 'item-2': ('FLYBIRD WB3 Adjustable Weight Bench', 'B09VXQWWDY'),
+ 'item-3': ('Iron Gym Total Upper Body Workout Bar for Doorway', 'B0B8P9MJPW'),
+ 'item-4': ('WHATAFIT Resistance Bands Set with Door Anchor, Handles and Ankle Straps', 'B07V7B2VJB'),
+ 'item-5': ('Amazon Basics Cast Iron Kettlebell, 35 Pounds', 'B0731FCS7T'),
+ 'item-6': ('ProsourceFit Extra Thick Exercise Puzzle Mat, 3/4 Inch, 24 Sq Ft', 'B01N5UTRZW'),
+ 'item-7': ('WOD Nation Adjustable Speed Jump Rope', 'B00ZWFYR98'),
+ 'item-8': ('TriggerPoint GRID Foam Roller, Original 13 Inch', 'B0040EGNIU')},
  "winter-skincare-for-men": {
   "item-1": ("CeraVe Hydrating Facial Cleanser, 16 oz", "B01MSSDEPK"),
   "item-2": ("The Ordinary Hyaluronic Acid 2% + B5 Serum, 1 oz", "B01MYEZPC8"),

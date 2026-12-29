@@ -6,6 +6,98 @@ def amz(q):
 
 # Each item: (heading, best_for, text, tip_or_None, button_label, amazon_query)
 POSTS = [
+{'slug': 'home-gym-small-apartment',
+ 'pillar': 'Hobbies',
+ 'kicker': 'Hobbies · Home fitness',
+ 'date': 'December 2026',
+ 'read': '11 min read',
+ 'title': 'How to Build a Home Gym in a Small Apartment',
+ 'desc': 'No spare room, no garage, thin walls? Eight pieces of gear that fit in a corner and cover a full workout, plus a simple plan to use them.',
+ 'intro': ["Every January the gyms fill up, the squat rack has a line, and by February half those people have quit. A lot of them didn't lose interest. They just got tired of the commute, the crowds "
+           'and the monthly fee for a place they visit twice a week.',
+           "A home gym fixes that, and you don't need a garage or a spare bedroom to have one. A corner of the living room and a closet shelf are enough. Below are eight pieces of gear that cover a "
+           "full-body workout, take up very little floor space and won't get you a note from the downstairs neighbor. Each one has a main pick and a second option that's cheaper, quieter or a good "
+           'partner for it.'],
+ 'items': [('1. Adjustable dumbbells',
+            'Anyone who wants real strength training without a rack of weights.',
+            'A full set of fixed dumbbells takes up a whole wall. A pair of adjustable dumbbells replaces most of it and sits in a space about the size of a carry-on bag. You turn a dial or move a '
+            "pin, and the handle picks up the plates you need. They're the single most useful thing on this list: presses, rows, curls, lunges, goblet squats and Romanian deadlifts all start here.",
+            "buy one size heavier than you think you need. You'll outgrow light weights on your lower body within a couple of months.",
+            'adjustable dumbbells',
+            'adjustable dumbbells'),
+           ('2. An adjustable bench',
+            'Guys who want to press, row and do step-ups at home.',
+            'A bench turns a pair of dumbbells into a proper gym. It gives you flat and incline presses, supported rows, split squats and step-ups, and it doubles as a seat for seated presses and '
+            "curls. An adjustable one that folds or stands on its end can slide behind a couch or into a closet when you're done.",
+            'measure where it will live before you buy. Check the folded size on the product page, not just the open size.',
+            'weight bench',
+            'adjustable weight bench'),
+           ('3. A doorway pull-up bar',
+            'Building your back and arms with no floor space at all.',
+            'Pull-ups and chin-ups are hard to replace with anything else, and a doorway bar takes up zero floor space. The leverage-style bars hook over the door frame and hold with your body '
+            'weight, so there are no screws and no holes in a rental. Take it down and it works on the floor for push-ups and dips.',
+            'check that your door frame is solid wood or metal trim and measure its width before ordering.',
+            'pull-up bar',
+            'doorway pull up bar'),
+           ('4. Resistance bands',
+            'Extra exercises, warm-ups and workouts when you travel.',
+            'Bands are cheap, silent and fit in a drawer. Tube bands with handles and a door anchor let you do cable-style moves at home: chest presses, rows, face pulls and triceps pushdowns. '
+            "They're also how you keep training in a hotel room, since the whole set packs into a small bag.",
+            'anchor the band on the hinge side of the door, then close and lock it. Never on the side that opens toward you.',
+            'resistance bands',
+            'resistance bands with handles'),
+           ('5. A kettlebell',
+            'Fast conditioning workouts and a stronger back and grip.',
+            'One kettlebell covers a surprising amount: swings, goblet squats, carries, presses and Turkish get-ups. Kettlebell swings are one of the best ways to get your heart rate up without '
+            "jumping, which matters when someone lives below you. It's also the easiest piece of equipment to store. It just sits in a corner.",
+            None,
+            'kettlebell',
+            'cast iron kettlebell'),
+           ('6. Floor protection',
+            'Renters, hardwood floors and anyone with a downstairs neighbor.',
+            'Dropping a dumbbell on a hardwood floor once is enough to learn this lesson. A few interlocking foam tiles give you a defined workout spot, protect the floor, cut down noise and make '
+            'floor exercises more comfortable. They come apart in seconds and stack flat behind a door or under a bed.',
+            "set the tiles down where the bench and dumbbells will go, not just where you'll stand. That's where the drops happen.",
+            'floor mat',
+            'exercise puzzle mat'),
+           ('7. A jump rope',
+            'Cheap, quick cardio that fits in a pocket.',
+            "A jump rope is the smallest piece of cardio gear you can own. Ten minutes of rope work leaves most people breathing hard. It's not the right pick for every apartment, though: skip it "
+            'indoors if you live upstairs from someone, and take it to a hallway on the ground floor, a parking area or a park instead.',
+            'set the length by standing on the middle of the rope. The handles should reach about to your armpits.',
+            'jump rope',
+            'speed jump rope'),
+           ('8. A foam roller',
+            'Tight hips, stiff backs and sore legs the day after.',
+            'Most guys skip recovery until something hurts. A foam roller takes five minutes after a workout or in front of the TV, and it helps tight calves, quads, hips and upper back feel looser. '
+            "It's also light enough to stand up in a closet.",
+            'roll slowly and pause on the tight spots. Fast rolling back and forth does very little.',
+            'foam roller',
+            'foam roller')],
+ 'extra_title': 'A simple three-day plan to get started',
+ 'extra': ["<p>Gear doesn't do much on its own. Here's an easy plan that uses everything above, three days a week, about 40 minutes each. Rest at least one day between sessions.</p>",
+           '<ul><li><strong>Day 1, push and legs:</strong> goblet squats, flat dumbbell press, split squats with one foot on the bench, seated dumbbell shoulder press, band triceps pushdowns. Three '
+           'sets of 8 to 12 reps each.</li><li><strong>Day 2, pull and core:</strong> pull-ups or band-assisted pull-ups, one-arm dumbbell rows on the bench, band face pulls, dumbbell curls, a '
+           'plank. Three sets each, planks for 30 to 45 seconds.</li><li><strong>Day 3, full body and conditioning:</strong> Romanian deadlifts with dumbbells, incline dumbbell press, kettlebell '
+           "swings, farmer's carries with the kettlebell or dumbbells, then 10 minutes of jump rope or extra swings.</li><li><strong>After every session:</strong> five minutes on the foam "
+           'roller.</li></ul>',
+           "<p>Start lighter than your ego wants. When you can do the top of the rep range for every set with good form, add a little weight next time. That's the whole program for the first few "
+           'months.</p>'],
+ 'extra_link': None,
+ 'outro': "You don't need a spare room to get strong. Clear a corner, put down a few floor tiles, start with dumbbells and a bench, and add the rest as you go. The best home gym is the one that's "
+          'three steps from your couch.',
+ 'images': [('Man doing a dumbbell row on a bench in the corner of a small apartment',
+             'Moody editorial photo of a man in his early thirties in a plain gray T-shirt and black shorts doing a one-arm dumbbell row on an adjustable bench in the corner of a small city '
+             'apartment, black foam floor tiles under the bench, dark wood floor and bookshelf behind him, warm lamp light from the side, early evening blue light through a tall window, film grain, '
+             'shot on 35mm. No logos, no readable text, no brand marks on the equipment.'),
+            ('Compact home gym gear stored neatly in an apartment corner',
+             'Moody editorial still life of a compact apartment home gym: a pair of black adjustable dumbbells on their trays, a cast iron kettlebell, a coiled jump rope and a foam roller on a few '
+             'black interlocking foam floor tiles, a folded weight bench standing upright against a dark wood wall, a doorway pull-up bar resting on a shelf, warm brass lamp light, film grain, '
+             'shallow depth of field. No logos, no readable text, no labels.'),
+            ('Man stretching on a foam roller in his living room after a workout',
+             'Moody editorial photo of a man in his late twenties in a dark sweatshirt and joggers using a foam roller on his upper back on a black exercise mat in a small, warmly lit living room, '
+             'leather sofa and wooden coffee table behind him, a kettlebell beside the mat, city lights through the window at night, relaxed expression, film grain, shot on 35mm. No logos, no '
+             'readable text.')]},
 {
  "slug": "winter-skincare-for-men",
  "pillar": "Grooming",
@@ -419,6 +511,16 @@ POSTS = [
 ]
 
 PINS = {
+ 'home-gym-small-apartment': [('Small Apartment Home Gym Ideas: 8 Pieces That Fit in a Corner', 'A home gym in one corner', 'man doing a dumbbell row on a bench in a dim apartment corner, foam tiles underfoot'),
+ ('Home Gym Ideas for Small Spaces: The Starter Setup', 'The small-space home gym', 'compact gear on black foam tiles: adjustable dumbbells, kettlebell, rope and roller'),
+ ('Apartment Home Gym Setup for Men', 'Your apartment gym, sorted', 'man pressing dumbbells on an incline bench beside a bookshelf, warm lamp light'),
+ ('Home Gym Essentials for Beginners: What to Buy First', 'Home gym essentials: buy these first', 'flat lay of adjustable dumbbells, resistance bands and a jump rope on dark wood'),
+ ('Small Home Gym Ideas: Adjustable Dumbbells Replace a Whole Rack', 'One pair replaces a whole rack', 'pair of black adjustable dumbbells in their trays on a dark wood floor'),
+ ('Doorway Pull Up Bar: The Zero Floor Space Upgrade', 'Zero floor space, real results', 'man doing a pull-up on a doorway bar in a narrow, warmly lit hallway'),
+ ('Home Workout Plan for Men: 3 Days a Week', 'The easy 3-day home workout', 'man doing goblet squats with a kettlebell on a mat in a small living room'),
+ ('Quiet Apartment Workout Tips: Keep the Neighbors Happy', 'Train hard, keep it quiet', 'man lowering dumbbells gently onto foam tiles in a dim apartment at dusk'),
+ ('Minimalist Home Gym Ideas for a Living Room', 'A gym that hides in plain sight', 'folded bench standing against a wall beside a leather sofa, kettlebell in the corner'),
+ ('Workout Recovery at Home: Foam Rolling for Men', 'Recover like you mean it', 'man foam rolling his upper back on a mat in a warm living room at night')],
  "winter-skincare-for-men": [
  ("Winter Skincare for Men: How to Fix Dry, Flaky Skin", "Fix dry, flaky winter skin", "man applying face cream at a dark wood vanity, frosted window behind"),
  ("Men's Skincare Routine for Winter: Morning and Night", "Your winter skincare routine, sorted", "man patting serum onto his face in a warm, dim bathroom"),

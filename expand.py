@@ -547,3 +547,96 @@ EXP["winter-skincare-for-men"] = {
  ],
  "outro": "And if one fix makes the biggest difference for you, keep doing it after spring arrives. Most guys find that a gentle cleanser and a decent moisturizer are worth keeping all year. The rest you can put away until the heat comes back on next winter.",
 }
+
+# ------------------------------------------------------------------ home gym
+EXP['home-gym-small-apartment'] = {'intro': ['Before you buy anything, think about three limits, because in an apartment they matter more than the equipment itself. Space: how much floor you can clear for a workout and where the '
+           "gear goes afterward. Noise: who lives below and beside you, and what time you'll train. Budget: you don't need everything on day one. A pair of dumbbells, a bench and a few floor tiles "
+           'cover most of what a commercial gym gives a beginner.',
+           'The picks below are ordered by how much they add. Items 1 to 3 build the core of the gym, and the rest fill in conditioning, flexibility and floor protection. Each item has a main pick '
+           'and a second option. Check the current price, weight options and delivery date on each product page before you buy, since home gym gear sells out often in January.'],
+ 'more': {1: "The BowFlex 552 is the classic adjustable dumbbell: each one adjusts from 5 to 52.5 pounds with a dial on the end, and they rest in their own trays when you're done. That range covers "
+             "most men for years on upper-body work and for a good while on legs. The trade-off is size: they're a bit longer than a fixed dumbbell, so very close-in moves take a little getting used "
+             "to. If you'd rather spend less, the second pick uses standard cast iron plates on a handle, which takes longer to change but costs much less and comes with a connector that turns the "
+             'pair into a short barbell.',
+          2: 'The FLYBIRD WB3 is one of the most popular budget adjustable benches: the back adjusts from flat to several incline angles, which is what you need for incline presses and supported '
+             "rows. Sit on it and check that it doesn't wobble when you shift your weight, and keep the pins fully seated every time you change the angle. If your space is really tight or your "
+             'budget is, a flat bench handles most exercises. You lose incline pressing, but you can still press, row, step up and do split squats.',
+          3: 'The Iron Gym bar is the one most people picture when you say doorway pull-up bar. It sits on the top of the door trim and braces against the frame, and the width adjusts and locks to '
+             "fit standard doorways. The trim can get scuffed over time, so put a strip of felt or a folded cloth where the bar touches if you care about the paint. If you can't do a pull-up yet, "
+             "that's normal. The loop bands in the second pick hang from the bar and take some of your weight until you can.",
+          4: 'The WHATAFIT set comes with several stackable tube bands, two handles, a door anchor, ankle straps and a carry bag. Because the bands stack, you can clip two or three together for '
+             'heavier moves like rows and chest presses. Look over the bands every few weeks and replace any that show cracks or nicks. The small loop bands in the second pick are a different tool: '
+             "they go around your legs for glute work and warm-ups, and they're useful for shoulder mobility too.",
+          5: "Kettlebells come in fixed weights, and choosing one is the hard part. Many men start swings with something in the 25 to 35 pound range, and lighter if you've never swung one before. "
+             "The Amazon Basics bell is plain cast iron with a wide handle that fits both hands for swings and goblet squats. Pick your weight on the product page. If you know you'll want more than "
+             'one weight, the adjustable BowFlex in the second pick covers several in one bell, which saves space but costs more than a single cast iron one.',
+          6: 'The ProsourceFit tiles are 3/4 inch thick, interlock like puzzle pieces and come with border pieces for clean edges. Six tiles cover about 24 square feet, which is enough for a bench '
+             "and room to move around it. Foam tiles cushion drops and soften noise, but they won't make dropped weights silent, so the habit that matters most is setting weights down instead of "
+             'letting them fall. If you only do floor work, stretching and bodyweight moves, a thick mat like the second pick rolls up and goes in a closet.',
+          7: "The WOD Nation rope uses a thin cable that turns quickly, and the length adjusts so you can cut it to your height. If you're new to jumping rope, it can feel too fast at first, so "
+             'start with short rounds: 30 seconds on, 30 seconds off. The DEGOL rope in the second pick has thicker foam handles and a slightly slower feel, which some beginners find easier. Either '
+             'way, jump on a mat or a forgiving surface, not on concrete in bare feet.',
+          8: "The TriggerPoint GRID is a firm, hollow roller with a textured surface and a rigid core, so it keeps its shape for years instead of going soft. At 13 inches it's short enough to store "
+             'anywhere. The Amazon Basics roller in the second pick is a smooth, high-density foam roller, softer and a good start if firm rollers feel like too much at first. Roll muscles, not '
+             'joints: skip the lower back and the knees, and go easy for the first week.'},
+ 'alts': {1: ('Budget pick',
+              'Yes4All Adjustable Dumbbells with Dumbbell Bar Connector',
+              'B0CX1XZZTD',
+              'Cast iron plates on spin-lock handles, with a connector that turns the pair into a short barbell.'),
+          2: ('Budget pick', 'Amazon Basics Flat Weight Bench', 'B072Z1WN4S', "A simple, sturdy flat bench for presses, rows and step-ups when you don't need incline."),
+          3: ('Pair it with',
+              'Serious Steel Fitness 41 Inch Assisted Pull-Up Band Set, #1 and #2',
+              'B0CWSJY6FX',
+              'Two loop bands that take some of your weight until you can do full pull-ups on your own.'),
+          4: ('Pair it with', 'Fit Simplify Resistance Loop Exercise Bands, Set of 5', 'B09MJKJYLQ', 'Small loop bands for leg and glute work, warm-ups and shoulder mobility, with a carry bag.'),
+          5: ('Upgrade', 'BowFlex SelectTech 840 Adjustable Kettlebell', 'B07X64MXBS', "One bell that adjusts from 8 to 40 pounds, so you don't need a row of them in the corner."),
+          6: ('For floor work',
+              'BalanceFrom GoYoga 1/2 Inch Extra Thick Exercise Mat with Carrying Strap',
+              'B07F2B374X',
+              'A thick mat for stretching, core and bodyweight moves that rolls up and stores in a closet.'),
+          7: ('Alternative', 'DEGOL Skipping Rope with Ball Bearings and Foam Handles', 'B07P2F2YHT', 'Thicker foam handles and an adjustable cable, a friendly pick for beginners.'),
+          8: ('Budget pick', 'Amazon Basics High-Density Foam Roller, 18 Inch', 'B00XM2MXK8', "A smooth, softer roller that's an easy place to start if firm rollers feel like too much.")},
+ 'sections': [('How much space you actually need',
+               "<p>Less than you think. A useful apartment gym fits in a rectangle about 6 feet by 4 feet, roughly the size of a yoga mat with some room on each side. That's enough to lie on a "
+               "bench, swing a kettlebell and do lunges. Here's how to find and plan the spot:</p>\n"
+               '<ul>\n'
+               '<li><strong>Check the ceiling first.</strong> Stand where you plan to train and press a broomstick overhead. If it hits a light fixture or a ceiling fan, move the spot.</li>\n'
+               '<li><strong>Pick a corner near a wall, not the middle of the room.</strong> The wall gives you a place to stand the bench and lean the foam roller, and it keeps everything out of '
+               'walking paths.</li>\n'
+               '<li><strong>Plan storage before you buy.</strong> Dumbbells sit in their trays under a side table or in a closet. Bands go in a drawer. The rope and roller stand in a corner. If '
+               'everything has a home, the living room still looks like a living room.</li>\n'
+               "<li><strong>Keep the setup time under two minutes.</strong> If you have to move a coffee table and three chairs to work out, you won't. A spot you can use without rearranging "
+               'anything is worth more than more space.</li>\n'
+               '</ul>'),
+              ('How to keep the neighbors happy',
+               '<p>Most apartment noise complaints come from impact: dropped weights, jumping and heavy footsteps. A few habits take care of almost all of it.</p>\n'
+               '<ul>\n'
+               "<li><strong>Set weights down, don't drop them.</strong> Finish every set by lowering the dumbbells to your knees, then to the floor. This one habit matters more than any mat.</li>\n"
+               '<li><strong>Train at reasonable hours.</strong> Mid-morning, after work and early evening are safest. Avoid very early mornings and late nights if someone lives below you.</li>\n'
+               "<li><strong>Choose quiet moves.</strong> Swap jumping exercises for kettlebell swings, step-ups and slow tempo squats. You'll still get your heart rate up.</li>\n"
+               "<li><strong>Put the gym over the quietest spot.</strong> Training above a hallway or a kitchen downstairs is better than above someone's bedroom. If you know your neighbor, it's fine "
+               'to ask.</li>\n'
+               '<li><strong>Check your lease.</strong> Some buildings have rules about exercise equipment or quiet hours. Know them before you buy a bench.</li>\n'
+               '</ul>'),
+              ('Mistakes to avoid',
+               '<ul>\n'
+               '<li><strong>Buying everything at once.</strong> Start with dumbbells, a bench and floor tiles. Use them for a month, then add what you actually miss.</li>\n'
+               '<li><strong>Buying weights that are too light.</strong> Cheap light dumbbells feel fine in week one and useless in week six. Adjustable dumbbells solve this.</li>\n'
+               '<li><strong>Skipping the warm-up.</strong> Five minutes of band work, bodyweight squats and arm circles makes the first set feel better and lowers the chance of a tweak.</li>\n'
+               "<li><strong>Using the pull-up bar on a weak frame.</strong> If the trim flexes, creaks or looks like it's held on with a few small nails, don't use a leverage bar there.</li>\n"
+               '<li><strong>Training without a plan.</strong> Random workouts feel productive and go nowhere. Follow the simple plan above and write down what you lifted.</li>\n'
+               '<li><strong>Letting the gym become a clothes rack.</strong> If the bench fills up with laundry, fold it away after each session so it stays a gym.</li>\n'
+               '</ul>')],
+ 'faq': [('Can you build a home gym in a small apartment?',
+          'Yes. Adjustable dumbbells, a folding or upright-storing bench, a doorway pull-up bar, resistance bands and a few foam floor tiles fit in a space about 6 by 4 feet and cover a full-body '
+          'workout.'),
+         ('What is the first piece of equipment to buy for a home gym?',
+          'A pair of adjustable dumbbells. They replace a full rack of weights and cover presses, rows, squats, lunges and deadlift variations. Add a bench next.'),
+         ('How do I work out in an apartment without bothering my neighbors?',
+          'Set weights down instead of dropping them, train on foam floor tiles, avoid jumping exercises if someone lives below you, and stick to daytime and early evening hours.'),
+         ('Will a doorway pull-up bar damage my door frame?',
+          'A leverage-style bar can scuff the trim over time, but it uses no screws. Put felt or a soft cloth where the bar touches, and only use it on solid door frames.'),
+         ('Are resistance bands enough to build muscle?',
+          'They can build muscle, especially for beginners, but most men progress faster with dumbbells for the big lifts. Bands work best alongside weights and for travel.')],
+ 'outro': "One last thing: put your workout days in your calendar like a meeting. The point of a home gym is that there's no commute and no excuse. Three sessions a week in your own corner will do "
+          'more for you than an expensive membership you use once a month.'}
