@@ -512,10 +512,10 @@ POSTS = [
 
 PINS = {
  'home-gym-small-apartment': [('Small Apartment Home Gym Ideas: 8 Pieces That Fit in a Corner', 'A home gym in one corner', 'man doing a dumbbell row on a bench in a dim apartment corner, foam tiles underfoot'),
- ('Home Gym Ideas for Small Spaces: The Starter Setup', 'The small-space home gym', 'compact gear on black foam tiles: adjustable dumbbells, kettlebell, rope and roller'),
+ ('Apartment Gym Ideas for Small Spaces: The Starter Setup', 'The small-space home gym', 'compact gear on black foam tiles: adjustable dumbbells, kettlebell, rope and roller'),
  ('Apartment Home Gym Setup for Men', 'Your apartment gym, sorted', 'man pressing dumbbells on an incline bench beside a bookshelf, warm lamp light'),
  ('Home Gym Essentials for Beginners: What to Buy First', 'Home gym essentials: buy these first', 'flat lay of adjustable dumbbells, resistance bands and a jump rope on dark wood'),
- ('Small Home Gym Ideas: Adjustable Dumbbells Replace a Whole Rack', 'One pair replaces a whole rack', 'pair of black adjustable dumbbells in their trays on a dark wood floor'),
+ ('Tiny Home Gym Ideas: Adjustable Dumbbells Replace a Whole Rack', 'One pair replaces a whole rack', 'pair of black adjustable dumbbells in their trays on a dark wood floor'),
  ('Doorway Pull Up Bar: The Zero Floor Space Upgrade', 'Zero floor space, real results', 'man doing a pull-up on a doorway bar in a narrow, warmly lit hallway'),
  ('Home Workout Plan for Men: 3 Days a Week', 'The easy 3-day home workout', 'man doing goblet squats with a kettlebell on a mat in a small living room'),
  ('Quiet Apartment Workout Tips: Keep the Neighbors Happy', 'Train hard, keep it quiet', 'man lowering dumbbells gently onto foam tiles in a dim apartment at dusk'),
