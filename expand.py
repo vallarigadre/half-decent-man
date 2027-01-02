@@ -640,3 +640,65 @@ EXP['home-gym-small-apartment'] = {'intro': ['Before you buy anything, think abo
           'They can build muscle, especially for beginners, but most men progress faster with dumbbells for the big lifts. Bands work best alongside weights and for travel.')],
  'outro': "One last thing: put your workout days in your calendar like a meeting. The point of a home gym is that there's no commute and no excuse. Three sessions a week in your own corner will do "
           'more for you than an expensive membership you use once a month.'}
+
+
+# ------------------------------------------------------------------ beard care
+EXP["beard-care-basics"] = {
+ "intro": [
+  "A quick, honest note on what a beard can and can't do. How thick it grows, where it fills in and how fast it gets there is mostly decided by your genes and your age. No oil or balm will grow hair where there are no follicles, whatever the bottle says. What good care does is make the beard you have look fuller, softer and neater, and stop the itch and flakes that make most guys give up. That's a bigger deal than it sounds.",
+  "If you're starting from clean-shaven, you don't need everything on day one. For the first month, the trimmer and the oil are enough. Once it's long enough to brush, add the wash, the brush and the balm. The scissors and the nose trimmer are for fine-tuning. Check the current price and delivery date on each product page before you buy.",
+ ],
+ "more": {
+  1: "The Philips Norelco Beard Trimmer 5000 has a precision dial with 40 lock-in length settings, self-sharpening metal blades and a charging stand, and it's fully waterproof, so you can rinse it under the tap when you're done. The small steps between lengths matter more than you'd think: they let you go a little shorter on the cheeks and a little longer on the chin, which is how a beard gets its shape instead of looking like a helmet. It also has a collector that catches some of the clippings, which your sink will appreciate.",
+  2: "The Viking Revolution set is a wash and a conditioner made with argan and jojoba oils, in big 17-ounce bottles that last a long time. Work a small amount of wash into the beard and the skin underneath with your fingertips, rinse, then leave the conditioner in for a minute or two while you finish your shower. Rinse well, because leftover conditioner can make a beard look limp. If your beard is short, a small squeeze of each is plenty.",
+  3: "Honest Amish Classic Beard Oil is a blend of natural oils with no mineral oil, in a small dropper bottle. Put three to five drops in your palm (a few more if your beard is long), rub your hands together and work it in from the neck upward, getting your fingertips down to the skin rather than just coating the top. Then brush or comb it through. At that rate a two-ounce bottle lasts a while. If you'd rather smell of nothing, or you wear cologne, the second pick is the same idea without fragrance.",
+  4: "Honest Amish Beard Balm is a leave-in conditioner in a two-ounce tin. Scrape out a fingertip's worth, about the size of a pea for a short beard, rub it between your palms until it's soft and almost clear, then work it in the direction the hair grows and finish with the brush. On days you use balm you can usually skip the oil, since it does both jobs. If you want a second tin for the gym bag or a fresher scent to rotate, the pick below comes as a two-pack.",
+  5: "The ZEUS handled brush has firm boar bristles and a wooden handle that's easier to control than a round palm brush, especially along the jaw and under the chin. Firm bristles get through thicker beards and down to the skin. If your beard is short or your skin is sensitive, a soft-bristle version is worth a look instead. Pair it with a small fine-toothed comb for the mustache and for checking that both sides are even before you trim. Rinse the brush every week or two with a little beard wash and let it dry bristles down.",
+  6: "Tweezerman's G.E.A.R. facial hair scissors are made for men's facial hair, with short blades that give you control around the lip and nose. Keep them for your face only, since cutting paper or packaging dulls them fast. Trim the mustache when it's dry, because damp hair looks longer than it is and it's easy to take off too much. A good habit is a quick scissor pass on the mustache every few days and a full trimmer session once a week.",
+  7: "The Panasonic ER-GN30 is a small wet and dry trimmer with a cleaning system that lets you rinse the clippings out under running water. It's compact enough for a drawer or a travel bag. Use it once a week in good light: point it straight up, keep the tip just inside the nostril, and move it gently in small circles. Do the same around the outer ear, and run it lightly over any eyebrow hairs that stick out well past the rest.",
+ },
+ "alts": {
+  1: ("Budget pick", "Wahl Stainless Steel Lithium Ion 2.0+ Beard Trimmer, Model 9864SS", "B07BB7B9H7", "An all-in-one kit with a beard trimmer, a shaver and a nose and ear trimmer in one box."),
+  2: ("Two in one", "Every Man Jack Beard + Face Wash, Sandalwood Teak, 2 Pack", "B09P2QDJBJ", "One bottle for your face and your beard, for guys who want fewer bottles in the shower."),
+  3: ("Fragrance-free pick", "Honest Amish Pure Beard Oil, Fragrance Free, 2 oz", "B00QQQZ9US", "No added scent, for sensitive skin or for guys who already wear cologne."),
+  4: ("Alternative", "Viking Revolution Citrus and Sandalwood Beard Balm, 2 oz, 2 Pack", "B07L9HVRJC", "Made with argan oil, jojoba oil and beeswax, with two tins so one can live in your bag."),
+  5: ("Pair it with", "Kent 81T Handmade Beard and Mustache Comb, Extra Small", "B004K3J6H6", "A fine-toothed pocket comb, saw-cut and hand polished in England, for the mustache and quick fixes."),
+  6: ("Safety pick", "Equinox Mustache Scissors with Curved, Rounded Tips", "B07WDLYBG1", "Rounded tips make it harder to nick yourself around the nose, lips and ears."),
+  7: ("Budget pick", "Philips Norelco Nose Trimmer 3000, NT3600/62", "B09MKF3RPW", "A simple trimmer for the nose, ears and eyebrows at a lower price."),
+ },
+ "sections": [
+  ("How to trim your neckline and cheek line", """<p>The neckline does more for a beard than anything else. Get it right and even a short, patchy beard looks deliberate. Get it wrong and a great beard looks scruffy.</p>
+<ul>
+<li><strong>Find the line.</strong> Put two fingers flat above your Adam's apple. The top of your fingers is roughly where the front of the neckline goes. From there, picture a gentle curve running back and up to just behind each earlobe.</li>
+<li><strong>Clear everything below it.</strong> Use the trimmer with no guard, or a shaver, and work upward toward the line, not across it. Go slowly the first time. You can always move the line up later, but moving it down means waiting for hair to grow back.</li>
+<li><strong>Don't go too high.</strong> The most common mistake is cutting the neckline right along the jaw. It makes the beard look like a chinstrap and the chin look softer. Stay under the jaw.</li>
+<li><strong>Leave the cheek line mostly alone.</strong> Follow the natural line where your beard stops on your cheeks, and only clean up the stray hairs above it. Carving a sharp, low cheek line makes the beard look thinner.</li>
+<li><strong>Check both sides from the front.</strong> Use the same guard setting on both sides, then look straight into the mirror before you take off more. Uneven sides are easier to see face on.</li>
+</ul>"""),
+  ("Beard care mistakes to avoid", """<ul>
+<li><strong>Quitting at week three.</strong> The itch and the patchiness are temporary for most guys. Give it at least a month before you decide.</li>
+<li><strong>Washing it with bar soap or shampoo every day.</strong> It strips the skin underneath and causes the flakes you're trying to avoid.</li>
+<li><strong>Trimming when it's wet.</strong> Wet hair looks longer and stretches. Trim dry so what you see is what you get.</li>
+<li><strong>Using too much product.</strong> A few drops of oil and a pea of balm. If your beard looks shiny or feels sticky, use less.</li>
+<li><strong>Forgetting the skin underneath.</strong> Dry skin is the usual cause of beard flakes. Get the oil and wash down to the skin, not just on the hair.</li>
+<li><strong>Never cleaning your tools.</strong> Brush the clippings out of the trimmer after every use, and rinse your beard brush now and then.</li>
+</ul>"""),
+  ("A simple daily and weekly routine", """<p>Once the beard has grown in, this is all it takes. About two minutes a day, plus ten minutes once a week.</p>
+<ul>
+<li><strong>Every day:</strong> rinse with warm water in the shower, pat dry, then a few drops of oil or a little balm, and a brush-through.</li>
+<li><strong>Two or three times a week:</strong> beard wash and conditioner instead of the plain rinse.</li>
+<li><strong>Every few days:</strong> a quick neckline touch-up and a scissor pass on the mustache.</li>
+<li><strong>Once a week:</strong> a full trim at your chosen length, plus the nose and ear trimmer.</li>
+<li><strong>Once a month:</strong> clean the trimmer properly and wash the brush.</li>
+</ul>"""),
+ ],
+ "faq": [
+  ("How long does it take to grow a full beard?", "It varies a lot from man to man. Many guys have something that looks like a beard after four to six weeks and a fuller look after two to three months. Give it at least a month before deciding it isn't working."),
+  ("Does beard oil make your beard grow faster?", "No. No product can make hair grow where your genes don't put it. What oil does is keep the skin underneath healthy and the hair soft, so the beard you have looks fuller and you're less likely to quit during the itchy phase."),
+  ("Should I use beard oil or beard balm?", "Oil for short beards and for moisturizing the skin. Balm for beards over about an inch that need some control. Many guys use oil most days and balm when they want the beard to stay put, or simply pick one."),
+  ("Why is my beard so itchy?", "In the first few weeks it's the new growth: the cut ends of short hairs poke the skin. Later on, itch usually means dry skin underneath. Use a gentle beard wash instead of soap and oil daily. If you get a red, scaly rash or bumps that don't improve, see a doctor or dermatologist."),
+  ("How do I fix a patchy beard?", "Time first, since many patches fill in as the surrounding hair grows longer and covers them. Brushing helps direct hair over thinner spots. If it's still patchy after a couple of months, a shorter style such as heavy stubble usually looks more even."),
+  ("How often should I trim my beard?", "A full trim once a week at your chosen length, with a neckline and mustache touch-up every few days. While you're growing it out, only clean up the neck and stray cheek hairs."),
+ ],
+ "outro": "And if you end up shaving it off in March, that's fine too. You'll know what your beard does, how long the awkward phase lasts, and exactly what to buy next winter.",
+}

@@ -7,6 +7,13 @@ def dp(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
 
 PICKS = {
+ 'beard-care-basics': {'item-1': ('Philips Norelco Beard Trimmer 5000, BT5785/40', 'B0FHXY7TMW'),
+ 'item-2': ('Viking Revolution Beard Wash & Conditioner Set, Sandalwood, 17 oz', 'B07JNCGGWH'),
+ 'item-3': ('Honest Amish Classic Beard Oil, 2 oz', 'B00M49SG0Q'),
+ 'item-4': ('Honest Amish Beard Balm Leave-In Conditioner, 2 oz', 'B009NNFB0O'),
+ 'item-5': ('ZEUS Boar Bristle Beard & Mustache Handled Brush, Firm Bristles', 'B00LV2SLWK'),
+ 'item-6': ('Tweezerman G.E.A.R. Facial Hair Scissors', 'B00I8H6FWY'),
+ 'item-7': ('Panasonic ER-GN30-K Nose, Ear and Facial Hair Trimmer', 'B0041R9NMO')},
  'home-gym-small-apartment': {'item-1': ('BowFlex Results Series 552 SelectTech Dumbbells (Pair)', 'B0G6Z84TQM'),
  'item-2': ('FLYBIRD WB3 Adjustable Weight Bench', 'B09VXQWWDY'),
  'item-3': ('Iron Gym Total Upper Body Workout Bar for Doorway', 'B0B8P9MJPW'),
